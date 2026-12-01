@@ -2,6 +2,14 @@
 Newest first. Append-only — entries are never rewritten.
 When this file exceeds ~300 lines, move the oldest half to `archive/log-2026.md`.
 
+## 2026-12-02 — Illustrated Worlds reader and owner audit
+
+`91b827e4` adds ten four-page stories, forty illustrated panels, ten shelf covers and twelve base-language meaning packs. Today opens the course target’s story or the shelf. A learner can finish the story, type or select a remembered word, reveal it or reread. A page number is kept per learner/book on the device. October’s longer books and the recording campaign were untouched.
+
+Independent Codex review requested four fixes, including an answer visible in four book titles, five translated lines that disagreed with the art, and an accessible description for the missing word. The corrected reader passed re-review. The final build and verify passed with zero lint errors and two existing warnings. Offline suites passed 32/32 with five known-stale exclusions. Today/Worlds browser fixtures passed 56/56, signed-in shell/iOS emulation 16/16, and 62 offline worker feeder/retry/recovery/finalization tests passed. Native editorial approval, physical iPhone/VoiceOver and live provider recovery remain open.
+
+The workspace report `investigations/lingwave-product-and-architecture-audit-2026-12-02.md` maps the current architecture, languages, erasure risks, measured performance, learning flow and rebuild sequence. Its production-build benchmark measured 5.67 s median largest contentful paint over three cold simulated-phone runs. The reader adds about 6 KiB gzip beyond the shared shell and loads its images on demand.
+
 ## 2026-11-07 — Build 4 available; provider account access restored
 
 Text repair `323ca7bf` deployed successfully to Vercel (`CkUYXqvXTcRGBEGRDqun6mxeMQeT`) and Railway (`4b080466-ec35-4557-a097-e756e0dab966`). Website and worker health returned 200; native translation preflight returned 204 with the correct origin. These are connectivity checks, not live paid feature checks.
