@@ -56,6 +56,7 @@
     "test:study-flashcard-pronunciation": "tsx scripts/test-study-flashcard-pronunciation.ts",
     "test:generate-category-picker-flow": "tsx scripts/test-generate-category-picker-flow.ts",
     "test:static-category-translations": "tsx scripts/test-static-category-translations.ts",
+    "test:picture-books": "tsx scripts/test-picture-books.ts",
     "test:static-library-integrity": "tsx scripts/test-static-library-integrity.ts",
     "test:vocabulary-library": "tsx scripts/test-vocabulary-library-contract.ts && tsx scripts/test-static-library-import.ts && tsx scripts/test-static-library-integrity.ts",
     "test:static-thematic-tts": "tsx scripts/test-static-thematic-tts.ts",

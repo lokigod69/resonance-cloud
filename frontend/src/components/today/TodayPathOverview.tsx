@@ -1,4 +1,4 @@
-import { Check, ChevronRight, ClipboardCheck, Play, Settings } from 'lucide-react'
+import { BookOpen, Check, ChevronRight, ClipboardCheck, Play, Settings } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import {
   resolveGuidedBaseContent,
@@ -136,6 +136,12 @@ export function TodayPathOverview({
       <div className="empty:hidden">
         <ScriptPracticeLink language={selectedLanguage} />
       </div>
+
+      <Link className="today-journey-books" to={`/today/worlds?language=${encodeURIComponent(selectedLanguage)}`}>
+        <BookOpen aria-hidden="true" size={20} />
+        {t('worlds.shelf')}
+        <ChevronRight aria-hidden="true" size={18} />
+      </Link>
 
       <section className="today-journey-route" aria-labelledby="today-journey-route-title">
         <div className="today-journey-routeHeading">

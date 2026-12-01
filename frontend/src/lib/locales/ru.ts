@@ -4,6 +4,20 @@
 import type { TranslationMessages } from '../translations'
 
 const messages = {
+  "worlds.shelf": "Книжки с картинками",
+  "worlds.blank": "пропущенное слово",
+  "worlds.page": "Страница {page} из {total}",
+  "worlds.next": "Следующая страница",
+  "worlds.previous": "Предыдущая страница",
+  "worlds.meaning": "Показать перевод",
+  "worlds.recall": "Вспомнить пропущенное слово",
+  "worlds.prompt": "Какое слово было в тексте?",
+  "worlds.reveal": "Показать слово",
+  "worlds.bank": "Варианты слов",
+  "worlds.check": "Проверить",
+  "worlds.try": "Попробуйте другое слово из рассказа.",
+  "worlds.reread": "Прочитать ещё раз",
+  "worlds.revealed": "В тексте было слово «{word}».",
   "scriptlab.practice.korean-hangul": "Практика хангыля",
   "scriptlab.practice.japanese-hiragana": "Практика хираганы",
   "scriptlab.practice.russian-cyrillic": "Практика кириллицы",

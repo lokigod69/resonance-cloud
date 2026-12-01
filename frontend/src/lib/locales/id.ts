@@ -4,6 +4,20 @@
 import type { TranslationMessages } from '../translations'
 
 const messages = {
+  "worlds.shelf": "Buku cerita bergambar",
+  "worlds.blank": "kata yang hilang",
+  "worlds.page": "Halaman {page} dari {total}",
+  "worlds.next": "Halaman berikutnya",
+  "worlds.previous": "Halaman sebelumnya",
+  "worlds.meaning": "Lihat artinya",
+  "worlds.recall": "Ingat kata yang hilang",
+  "worlds.prompt": "Kata apa yang kamu baca?",
+  "worlds.reveal": "Tampilkan kata",
+  "worlds.bank": "Pilihan kata",
+  "worlds.check": "Periksa",
+  "worlds.try": "Coba kata lain dari cerita ini.",
+  "worlds.reread": "Baca lagi",
+  "worlds.revealed": "Katanya adalah “{word}”.",
   "scriptlab.practice.korean-hangul": "Latihan Hangul",
   "scriptlab.practice.japanese-hiragana": "Latihan hiragana",
   "scriptlab.practice.russian-cyrillic": "Latihan aksara Kiril",

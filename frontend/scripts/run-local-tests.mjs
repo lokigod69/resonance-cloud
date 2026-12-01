@@ -33,6 +33,7 @@ const SCRIPTS = [
   'test:card-generation-progress',
   'test:word-metadata',
   'test:static-category-translations',
+  'test:picture-books',
   'test:vocabulary-library',
   'test:static-thematic-tts',
   'test:phase1g:storage-cleanup',

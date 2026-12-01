@@ -1,3 +1,13 @@
+.today-journey-books {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 44px;
+  margin: .5rem clamp(1.25rem, 5vw, 4.5rem);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
 .today-journey-overview {
   --journey-ink: color-mix(in srgb, var(--app-bg) 30%, #08070d);
   --journey-paper: color-mix(in srgb, #fff 92%, var(--text-primary));

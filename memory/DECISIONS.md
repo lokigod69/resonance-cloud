@@ -468,3 +468,7 @@ Keep working rules in AGENTS and the feature/skill/check map in frontend/README.
 
 - Keep the existing device-speech fallback for Text cards and remove calls to the legacy audio route that never shipped. Restoring basic saves does not justify introducing a new paid pipeline or pretending a recording was regenerated.
 - A headword edit invalidates its prior recording atomically. Every playback fallback must respect source-text identity, including case, while translation-only edits retain existing recordings. Home caches include content identity and keep the current sheet's recording until Next.
+
+## 2026-12-02 — First illustrated Worlds release
+
+- Enter from Today and open the course target’s book when available. Give every story its ending before optional recall. Load generated illustrations as static panels and keep narration off so reading carries no generation cost. The ten four-page originals have a separate editorial identity from October’s sixteen unpublished six-page books.

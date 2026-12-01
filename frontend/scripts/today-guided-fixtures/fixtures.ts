@@ -1,6 +1,7 @@
 /* eslint-disable */
 import { getGuidedPathLessons, resolveGuidedLessonVariant, resolveGuidedBaseContent, type GuidedLesson } from '@/data/guidedLessons'
 import type { TodayFixtureScenario } from './stubs/scenario'
+import { pictureBooks } from '@/data/worlds/books'
 import { Ctx, bodyText, byText, pressKey, q, qa, shot, sleep, textOf, typeInto, waitFor, waitGone } from './utils'
 
 type Fixture = {
@@ -642,6 +643,88 @@ const trophyImeFixture: Fixture = {
 }
 
 export const FIXTURES: Fixture[] = [
+  {
+    id: 'worlds-reader-320', name: 'Today opens a book in the course language; bookmark, meaning, recall and reveal work',
+    viewport: SE, scenario: { route: ROUTE, baseLanguage: 'German', activeLanguage: 'English' },
+    async run(ctx) {
+      await waitForOverview()
+      q<HTMLAnchorElement>('.today-journey-books')!.click()
+      await waitFor('first panel', () => q<HTMLImageElement>('.worlds-panel')?.naturalWidth)
+      ctx.check('course target opened directly', textOf(q('.worlds-reader h1')) === 'The smallest passenger')
+      q<HTMLButtonElement>('.worlds-meaning-toggle')!.click()
+      await waitFor('German meaning', () => textOf(q('.worlds-meaning')).includes('Papier'))
+      await shot('meaning')
+      for (let i = 2; i <= 4; i++) {
+        q<HTMLButtonElement>('.worlds-turn .worlds-primary')!.click()
+        await waitFor('new panel', () => q<HTMLImageElement>('.worlds-panel')?.src.endsWith(`-${i}.webp`))
+      }
+      q<HTMLAnchorElement>('.worlds-nav a:last-child')!.click()
+      await waitFor('shelf', () => qa('.worlds-shelf li').length === 10)
+      q<HTMLAnchorElement>('.worlds-shelf a')!.click()
+      await waitFor('bookmark applied', () => q<HTMLImageElement>('.worlds-panel')?.src.endsWith('-4.webp'))
+      q<HTMLButtonElement>('.worlds-turn .worlds-primary')!.click()
+      const field = await waitFor('recall input', () => q<HTMLInputElement>('.worlds-practice input'))
+      ctx.check('field describes the sentence with a named blank', field.getAttribute('aria-describedby') === 'worlds-cloze'
+        && textOf(q('#worlds-cloze .sr-only')) === 'Lücke')
+      ctx.check('original and image hidden during recall', !q('.worlds-panel') && !textOf(q('.worlds-passage')).includes('leaf'))
+      typeInto(field, 'stone')
+      await pressKey('Enter', '.worlds-practice input', 13)
+      await waitFor('specific retry', () => textOf(q('.worlds-practice [role=status]')).includes('anderes Wort'))
+      byText('.worlds-practice button', 'Wort aufdecken')!.click()
+      await waitFor('reveal', () => textOf(q('.worlds-passage')).includes('brown leaf.'))
+      ctx.check('reveal does not claim correct', textOf(q('.worlds-practice [role=status]')).includes('Das Wort war'))
+      byText('.worlds-turn button', 'Noch einmal')!.click()
+      await waitFor('reread page one', () => q<HTMLImageElement>('.worlds-panel')?.src.endsWith('-1.webp'))
+      ctx.check('fits narrow phone', document.documentElement.scrollWidth <= innerWidth)
+    },
+  },
+  {
+    id: 'worlds-shelf-1440', name: 'Every book, illustration and localized page meaning opens from the shelf',
+    viewport: DESKTOP, scenario: { route: '/today/worlds/nonexistent', baseLanguage: 'Polish' },
+    async run(ctx) {
+      await waitFor('unknown route recovers to shelf', () => qa('.worlds-shelf a').length === 10)
+      await waitFor('first cover', () => q<HTMLImageElement>('.worlds-shelf img')?.naturalWidth)
+      await shot('shelf')
+      for (const book of pictureBooks) {
+        q<HTMLAnchorElement>(`.worlds-shelf a[href$="/${book.id}"]`)!.click()
+        for (let i = 0; i < book.pages.length; i++) {
+          await waitFor('page text', () => textOf(q('.worlds-passage')) === book.pages[i])
+          const img = q<HTMLImageElement>('.worlds-panel')!
+          await img.decode()
+          ctx.check(`${book.id} panel ${i + 1}`, img.naturalWidth > 300)
+          q<HTMLButtonElement>('.worlds-meaning-toggle')!.click()
+          await waitFor('translated meaning', () => textOf(q('.worlds-meaning')).length > 12)
+          q<HTMLButtonElement>('.worlds-turn .worlds-primary')!.click()
+        }
+        const field = await waitFor('recall input', () => q<HTMLInputElement>('.worlds-practice input'))
+        ctx.check(`${book.id} has no visible answer before a hint`, !bodyText().includes(book.missingWord))
+        typeInto(field, book.missingWord)
+        await pressKey('Enter', '.worlds-practice input', 13)
+        await waitFor('typed recall correct', () => !q('.worlds-practice input') && textOf(q('.worlds-practice strong')) === book.missingWord)
+        q<HTMLAnchorElement>('.worlds-nav a:last-child')!.click()
+        await waitFor('shelf', () => qa('.worlds-shelf a').length === 10)
+      }
+    },
+  },
+  {
+    id: 'worlds-japanese-390', name: 'Japanese page turn, word bank and Japanese-script answer on a phone',
+    viewport: MOBILE, scenario: { route: '/today/worlds/bears-scarf', baseLanguage: 'Korean' },
+    async run(ctx) {
+      await waitFor('reader in Korean', () => textOf(q('.worlds-count')).includes('쪽'))
+      await waitFor('panel rendered', () => q<HTMLImageElement>('.worlds-panel')?.naturalWidth)
+      await shot('page')
+      for (let i = 0; i < 4; i++) {
+        q<HTMLButtonElement>('.worlds-turn .worlds-primary')!.click()
+        await sleep(60)
+      }
+      byText('button', '단어 선택지')!.click()
+      await waitFor('bank', () => byText('button', 'ハンカチ'))
+      byText('button', 'ハンカチ')!.click()
+      await waitFor('restored sentence', () => !q('.worlds-practice input') && textOf(q('.worlds-practice strong')) === 'ハンカチ')
+      ctx.check('fits phone', document.documentElement.scrollWidth <= innerWidth)
+      await shot('recall')
+    },
+  },
   {
     id: 'today-directory-levels-1440',
     name: 'Level browsing scopes the paths and follows the selected language',

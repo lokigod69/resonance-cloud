@@ -4,6 +4,20 @@
 import type { TranslationMessages } from '../translations'
 
 const messages = {
+  "worlds.shelf": "Książki obrazkowe",
+  "worlds.blank": "brakujące słowo",
+  "worlds.page": "Strona {page} z {total}",
+  "worlds.next": "Następna strona",
+  "worlds.previous": "Poprzednia strona",
+  "worlds.meaning": "Pokaż znaczenie",
+  "worlds.recall": "Uzupełnij brakujące słowo",
+  "worlds.prompt": "Jakiego słowa użyto w tekście?",
+  "worlds.reveal": "Odsłoń słowo",
+  "worlds.bank": "Słowa do wyboru",
+  "worlds.check": "Sprawdź",
+  "worlds.try": "Spróbuj innego słowa z opowieści.",
+  "worlds.reread": "Przeczytaj ponownie",
+  "worlds.revealed": "W tekście było słowo „{word}”.",
   "scriptlab.practice.korean-hangul": "Ćwicz hangul",
   "scriptlab.practice.japanese-hiragana": "Ćwicz hiraganę",
   "scriptlab.practice.russian-cyrillic": "Ćwicz cyrylicę",

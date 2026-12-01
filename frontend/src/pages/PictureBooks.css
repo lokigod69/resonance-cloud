@@ -1,0 +1,114 @@
+.worlds-shell {
+  max-width: 68rem;
+  min-height: 100dvh;
+  margin-inline: auto;
+  padding: max(1rem, env(safe-area-inset-top)) clamp(1rem, 4vw, 3rem) max(2rem, env(safe-area-inset-bottom));
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+.worlds-nav, .worlds-actions, .worlds-practice form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+.worlds-nav { justify-content: space-between; margin-bottom: clamp(1.25rem, 4vw, 3rem); }
+.worlds-nav a, .worlds-shell button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  min-height: 44px;
+  padding: .55rem .9rem;
+  border-radius: .65rem;
+  font-size: .95rem;
+  font-weight: 600;
+}
+.worlds-nav a { color: var(--text-secondary); padding-inline: .35rem; }
+.worlds-nav svg, .worlds-actions svg { width: 1.2rem; }
+.worlds-shell h1, .worlds-shelf strong, .worlds-passage {
+  font-family: Georgia, 'Times New Roman', serif;
+  text-wrap: pretty;
+}
+.worlds-shell h1 {
+  font-size: clamp(2rem, 6vw, 4rem);
+  font-weight: 500;
+  letter-spacing: -.035em;
+  line-height: 1.12;
+  margin: .25rem 0 clamp(1.15rem, 3vw, 2rem);
+}
+.worlds-language, .worlds-count {
+  font-size: .9rem;
+  line-height: 1.45;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+.worlds-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.4rem, 4vw, 3rem);
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 1.25rem;
+}
+.worlds-spread:has(.worlds-practice) { grid-template-columns: minmax(0, 36rem); }
+.worlds-panel { width: 100%; height: auto; aspect-ratio: 1; border-radius: .35rem; }
+.worlds-passage {
+  margin: .8rem 0;
+  font-size: clamp(1.45rem, 3.2vw, 2.25rem);
+  line-height: 1.45;
+}
+.worlds-copy { min-width: 0; }
+.worlds-shell button { background: var(--surface-2); color: var(--text-primary); border: 1px solid var(--border-subtle); }
+.worlds-shell .worlds-primary { background: var(--text-primary); color: var(--app-bg); }
+.worlds-shell button:disabled { opacity: .5; }
+.worlds-shell button:focus-visible, .worlds-shell a:focus-visible, .worlds-shell input:focus-visible {
+  outline: 3px solid var(--accent-2);
+  outline-offset: 3px;
+}
+.worlds-shell .worlds-meaning-toggle {
+  background: transparent;
+  color: var(--text-secondary);
+  border: 0;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  padding-inline: 0;
+}
+.worlds-meaning { border-inline-start: 2px solid var(--accent-2); padding-inline-start: .9rem; line-height: 1.6; }
+.worlds-turn { margin-top: 1.25rem; }
+.worlds-practice h2 { font-weight: 600; margin-top: 1rem; }
+.worlds-practice strong { color: var(--accent-2); }
+.worlds-practice form, .worlds-practice .worlds-actions { margin: .75rem 0; }
+.worlds-practice input {
+  flex: 1 1 10rem;
+  min-width: 0;
+  min-height: 44px;
+  padding: .55rem .8rem;
+  background: var(--surface-1);
+  color: var(--text-primary);
+  border: 1px solid var(--text-secondary);
+  border-radius: .55rem;
+}
+.worlds-shelf {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 12rem), 1fr));
+  gap: 1.65rem 1.15rem;
+  list-style: none;
+  padding: 1rem 0;
+}
+.worlds-shelf a { display: grid; gap: .3rem; }
+.worlds-shelf img { width: 100%; aspect-ratio: 1; border-radius: .35rem; margin-bottom: .25rem; }
+.worlds-shelf strong { font-size: 1.35rem; line-height: 1.2; }
+@media (max-width: 42rem) {
+  .worlds-spread { grid-template-columns: minmax(0, 1fr); gap: .9rem; }
+  .worlds-panel { width: min(100%, 52dvh); justify-self: center; }
+  .worlds-turn { margin-top: .75rem; }
+  .worlds-shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem .75rem; }
+}
+@media (max-width: 24rem) and (max-height: 42rem) {
+  .worlds-nav { margin-bottom: .6rem; }
+  .worlds-reader h1 { font-size: 1.7rem; margin-block: .15rem .7rem; }
+  .worlds-spread { padding-top: .7rem; gap: .55rem; }
+  .worlds-panel { width: min(100%, 35dvh); }
+  .worlds-passage { margin-block: .45rem; font-size: 1.35rem; }
+}

@@ -4,6 +4,20 @@
 import type { TranslationMessages } from '../translations'
 
 const messages = {
+  "worlds.shelf": "絵本",
+  "worlds.blank": "空欄",
+  "worlds.page": "全{total}ページ中{page}ページ",
+  "worlds.next": "次のページ",
+  "worlds.previous": "前のページ",
+  "worlds.meaning": "意味を見る",
+  "worlds.recall": "抜けている言葉を思い出す",
+  "worlds.prompt": "どんな言葉が出てきましたか？",
+  "worlds.reveal": "答えを見る",
+  "worlds.bank": "言葉の候補",
+  "worlds.check": "答え合わせ",
+  "worlds.try": "お話に出てきた別の言葉を試してみましょう。",
+  "worlds.reread": "もう一度読む",
+  "worlds.revealed": "答えは「{word}」です。",
   "scriptlab.practice.korean-hangul": "ハングルの練習",
   "scriptlab.practice.japanese-hiragana": "ひらがなの練習",
   "scriptlab.practice.russian-cyrillic": "キリル文字の練習",

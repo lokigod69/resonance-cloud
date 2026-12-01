@@ -4,6 +4,20 @@
 import type { TranslationMessages } from '../translations'
 
 const messages = {
+  "worlds.shelf": "그림책",
+  "worlds.blank": "빈칸",
+  "worlds.page": "전체 {total}쪽 중 {page}쪽",
+  "worlds.next": "다음 쪽",
+  "worlds.previous": "이전 쪽",
+  "worlds.meaning": "뜻 보기",
+  "worlds.recall": "빈칸에 들어갈 단어 떠올리기",
+  "worlds.prompt": "이야기에서 어떤 단어를 읽었나요?",
+  "worlds.reveal": "단어 보기",
+  "worlds.bank": "단어 선택지",
+  "worlds.check": "확인",
+  "worlds.try": "이야기에 나온 다른 단어를 넣어 보세요.",
+  "worlds.reread": "다시 읽기",
+  "worlds.revealed": "정답은 ‘{word}’입니다.",
   "scriptlab.practice.korean-hangul": "한글 연습",
   "scriptlab.practice.japanese-hiragana": "히라가나 연습",
   "scriptlab.practice.russian-cyrillic": "키릴 문자 연습",

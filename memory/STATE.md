@@ -1,5 +1,5 @@
 # Current State
-Last updated: 2026-11-07
+Last updated: 2026-12-02
 
 Current truth and next actions. Release evidence is in LOG.md; older snapshot: [[archive/state-2026-09-07]].
 
@@ -17,6 +17,7 @@ Current truth and next actions. Release evidence is in LOG.md; older snapshot: [
 
 ## In progress
 - Guided text: eight targets have 100 written B1 lessons; Indonesian/Japanese/Polish/Russian still need P3–P10. German B1 is in Today; other staged writing remains offline. B2 counts: Korean 100, German 40, other ten 20 each. **320 B1 and 860 B2 lessons remain unwritten**. The 80 October B2 revisions passed offline review. Verdicts: `frontend/content-drafts/text-2026-11/index.json`; reader: `investigations/lingwave-guided-text-2026-11-06.html`. Guided Path TTS is on hold.
+- Today → Picture books has a silent four-page starter in ten targets, with meanings in all twelve bases. Native proofreading, physical iPhone checks and a learner trial remain open.
 - Worlds: sixteen reviewed en-GB/es-ES mini books remain unpublished. Separate free-account pilot saved Spanish Emilio; English Nathaniel was blocked by ElevenLabs' connection limit and settled without audio. Listening pending; no full book recorded. Last reported balance 9,961; `tmp/STORYBOOKS_20261006/status.json`. No auto-retry; heartbeat paused. Future recording needs separate review/accounting.
 - Audio: released v4 batches finished (twelve-target A1/A2, English Wistful/Sharp, existing German B1, reviewed new paths). Polish A1 P2 excluded for lexical conflict; Cebuano has 107 formatting aliases and Corazon's verified locale is null. Listening, runtime/catalog/twelve-base integration and production approval remain. No dispatcher active; receipts/audio/capped ledger preserved in ignored `review-artifacts/guided-audio-20261003`.
 - agent-hygiene: September implementation and October navigation/docs pass done. Owner calls remain on BOARD; deferred work is in `investigations/project-audit-2026-09-25/IMPLEMENTATION_PLAN.md`.
@@ -35,7 +36,8 @@ Current truth and next actions. Release evidence is in LOG.md; older snapshot: [
 
 ## Next actions
 - Finish the prepared OpenRouter updates and redeploy, then verify bounded live Text, Standard and Lens runs with an approved budget. Install internal build 1.0 (4) and complete the physical-device pass; offline checks do not prove provider recovery.
-- Continue Indonesian/Japanese/Polish/Russian B1 P3–P10 with verified hashes and alternative-answer checks. Korean intermediate text is in the local reader. Recording/mini books stay paused. The old French/Portuguese P6–P10 action is superseded by their completed B1 writing.
+- Continue Indonesian/Japanese/Polish/Russian B1 P3–P10 with verified hashes and alternative-answer checks. Korean intermediate text is in the local reader. Recording stays paused. The old French/Portuguese P6–P10 action is superseded by their completed B1 writing.
+- The December audit proposes account erasure, an accurate public language list and a scene-to-Keep pilot. See `investigations/lingwave-product-and-architecture-audit-2026-12-02.md` in the workspace.
 - Owner: rotate the credentials pasted into April–May Codex prompts; the physical iPhone pass; the six hardening decisions; PostHog credentials to switch analytics on; the Supabase outstanding-invoice warning.
 - Agents: after an owner OK, run the storage deletion; migrate the Gemini TTS and xAI Live models with a paid sample; the Today visual leftovers are the next product design scope (use `ui-critic-loop`).
 

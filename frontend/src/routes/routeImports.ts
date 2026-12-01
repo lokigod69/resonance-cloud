@@ -10,6 +10,7 @@ export const routeImports = {
   dashboardPG: () => import('@/pages/DashboardPG'),
   lens: () => import('@/pages/Lens'),
   today: () => import('@/pages/Today'),
+  pictureBooks: () => import('@/pages/PictureBooks'),
   guidedCheckpoint: () => import('@/pages/GuidedCheckpoint'),
   categoryList: () => import('@/pages/categories/CategoryListPage'),
   categoryDetail: () => import('@/pages/categories/CategoryDetailPage'),

@@ -51,6 +51,7 @@ const Dashboard = lazyWithRetry(routeImports.dashboard, 'dashboard')
 const DashboardPG = lazyWithRetry(routeImports.dashboardPG, 'dashboard-pg')
 const Lens = lazyWithRetry(routeImports.lens, 'lens')
 const Today = lazyWithRetry(routeImports.today, 'today')
+const PictureBooks = lazyWithRetry(routeImports.pictureBooks, 'picture-books')
 const GuidedCheckpoint = lazyWithRetry(routeImports.guidedCheckpoint, 'guided-checkpoint')
 const CategoryListPage = lazyWithRetry(routeImports.categoryList, 'category-list')
 const CategoryDetailPage = lazyWithRetry(routeImports.categoryDetail, 'category-detail')
@@ -242,6 +243,7 @@ function AppRoutes() {
         {/* Canvas is a headerless immersion mode (like the games above) — lifted out of the skin layouts so no global header overlaps its toolbar */}
         <Route path="/study/canvas" element={<StudyCanvas />} />
         {VISUAL_LENS_ENABLED ? <Route path="/lens" element={<Lens />} /> : null}
+        <Route path="/today/worlds/:bookId?" element={<PictureBooks />} />
 
         {/* User-facing routes — skin-aware layout */}
         {skin === 'glassy' ? (

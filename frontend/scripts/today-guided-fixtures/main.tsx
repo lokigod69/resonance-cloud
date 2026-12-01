@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client'
 import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom'
 import Today from '@/pages/Today'
 import GuidedCheckpoint from '@/pages/GuidedCheckpoint'
+import PictureBooks from '@/pages/PictureBooks'
 import './harness.css'
 import { FIXTURES } from './fixtures'
 import { Ctx } from './utils'
@@ -38,6 +39,7 @@ async function main() {
         <Routes>
           <Route path="/today" element={<Today />} />
           <Route path="/today/checkpoint" element={<GuidedCheckpoint />} />
+          <Route path="/today/worlds/:bookId?" element={<PictureBooks />} />
           <Route path="/dashboard" element={<div>Dashboard</div>} />
         </Routes>
       </MemoryRouter>

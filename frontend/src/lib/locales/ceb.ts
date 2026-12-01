@@ -4,6 +4,20 @@
 import type { TranslationMessages } from '../translations'
 
 const messages = {
+  "worlds.shelf": "Mga librong may hulagway",
+  "worlds.blank": "kulang nga pulong",
+  "worlds.page": "Panid {page} sa {total}",
+  "worlds.next": "Sunod nga panid",
+  "worlds.previous": "Miaging panid",
+  "worlds.meaning": "Tan-awa ang kahulogan",
+  "worlds.recall": "Hinumdomi ang kulang nga pulong",
+  "worlds.prompt": "Unsang pulonga ang imong nabasa?",
+  "worlds.reveal": "Ipakita ang pulong",
+  "worlds.bank": "Mga kapilian nga pulong",
+  "worlds.check": "Susiha",
+  "worlds.try": "Sulayi ang laing pulong gikan sa sugilanon.",
+  "worlds.reread": "Basaha pag-usab",
+  "worlds.revealed": "Ang pulong mao ang “{word}”.",
   "scriptlab.practice.korean-hangul": "Pagpraktis og Hangul",
   "scriptlab.practice.japanese-hiragana": "Pagpraktis og hiragana",
   "scriptlab.practice.russian-cyrillic": "Pagpraktis og Siriliko",
