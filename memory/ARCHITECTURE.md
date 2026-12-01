@@ -3,7 +3,7 @@ Last verified: 2026-09-07 for the hardening additions below; 2026-09-25 for the 
 
 ## Worlds reader
 
-The Worlds reader added on 2026-12-02 is a lazy signed-in route at `/today/worlds/:bookId?`. Today supplies the chosen target. `frontend/src/data/worlds/books.ts` owns stable book identities, target text and one optional recall per book. The reader imports meanings by base on request and fetches individual WebP panels from `frontend/public/worlds/first-stories/`. The current page is device-local and scoped by learner and book. No worker, database or narration is needed to turn a page.
+The signed-in Worlds reader loads at `/today/worlds/:bookId?`. Today opens a first story in the selected course when one exists. The shelf at `?collection=after-hours` contains the adult series. `frontend/src/data/worlds/books.ts` owns the target passages, level and study title where applicable, plus a final recall prompt for each book. Page meanings load by base language. Static WebPs live under `frontend/public/worlds/{first-stories,after-hours}/`. Only pressing the study button requests the original. Each page visit starts with its covered illustration. The device-local bookmark stores only the page, keyed by learner and book.
 
 ## September 7 architecture additions
 

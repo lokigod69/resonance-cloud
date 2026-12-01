@@ -472,3 +472,7 @@ Keep working rules in AGENTS and the feature/skill/check map in frontend/README.
 ## 2026-12-02 — First illustrated Worlds release
 
 - Enter from Today and open the course target’s book when available. Give every story its ending before optional recall. Load generated illustrations as static panels and keep narration off so reading carries no generation cost. The ten four-page originals have a separate editorial identity from October’s sixteen unpublished six-page books.
+
+## 2026-12-02 — Adult Worlds editions
+
+- Let learners choose After Hours from the bookshelf. Each romance ends in a line someone might use on a date. The original NUDECUDE photograph opens by deliberate choice on the third page and closes on navigation. The reader can complete the exercise with either illustration. The owner deferred saving story lines to Word Stream pending further review.

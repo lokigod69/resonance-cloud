@@ -2,6 +2,14 @@
 Newest first. Append-only — entries are never rewritten.
 When this file exceeds ~300 lines, move the oldest half to `archive/log-2026.md`.
 
+## 2026-12-02 — After Hours
+
+App commit `448e3cda` adds five four-page photographic romances at `/today/worlds?collection=after-hours`. Spanish A1, German A2, Russian B1, Korean B1 and French B2 each teach an invitation and finish with optional in-book recall. French fills the unspecified fifth slot. All twelve base languages have page meanings, controls and descriptions. The owner deferred Word Stream. No narration or worker runs were needed.
+
+The five originals come from NUDECUDE’s published [Beyond the Frame](https://nudecude.art/experience/) edition. The app copies its SHA-256-verified public WebPs, with titles and artist credit on reveal. The clothed German, Korean and French alternatives were edited from the originals. The Spanish and Russian alternatives are separately composed scenes. The 30 deployed WebPs total 1,168,432 bytes and load individually.
+
+Independent Codex review identified two misleading panels and an inaccessible announcement. The corrected commit passed re-review. Browser fixtures passed 109 assertions across five scenarios at 320, 390 and 1440 pixels, including original reveal, restore on page turn, returning to a saved page, and recall with the artwork unopened. The catalog covers all 15 books and 12 meaning editions. Offline suites passed 32/32 with five existing exclusions. English glosses passed fact and banned-phrase checks. The automated long-form editorial rhythm check flagged the short quoted dialogue. It was kept to preserve the lines learners read in each scene. Native editorial calibration, a physical iPhone and an assistive-technology listening session remain open.
+
 ## 2026-12-02 — Illustrated Worlds reader and owner audit
 
 `91b827e4` adds ten four-page stories, forty illustrated panels, ten shelf covers and twelve base-language meaning packs. Today opens the course target’s story or the shelf. A learner can finish the story, type or select a remembered word, reveal it or reread. A page number is kept per learner/book on the device. October’s longer books and the recording campaign were untouched.
