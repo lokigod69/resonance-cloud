@@ -114,63 +114,64 @@ export const pictureBooks: PictureBook[] = [
     missingWord: "iring", choices: ["iro","iring","ilaga"],
   },
   {
-    id: 'two-seats', target: 'es', language: 'Spanish', title: "Dos sillas",
+    id: 'two-seats', target: 'es', language: 'Spanish', title: "Sin flash",
     study: { level: 'A1', title: "The distance between lights" },
     pages: [
-      "Inés tiene dos sillas en la azotea. «¿Ves bien desde aquí?»",
-      "Pone su abrigo en una silla. «¿Y yo?», le pregunto.",
-      "Me enseña una foto. Es de noche. Hay luces en el pasto. «Así empieza la película».",
-      "Inés quita el abrigo. «¿Te sientas conmigo?»",
+      "Inés y yo estamos en el jardín. Ya es de noche. Ella tiene mi cámara.",
+      "Una luz amarilla pasa cerca. «¿La ves?», dice Inés. Apaga la lámpara.",
+      "Me da la cámara. «Quiero una foto aquí, en el pasto. Sin ropa y sin flash».",
+      "Inés se sienta desnuda entre las luces. Mira las luces. «Ahora sí. Toma la foto».",
     ],
-    missingWord: "conmigo", choices: ["aquí","conmigo","mañana"],
+    missingWord: "foto", choices: ["silla","foto","llave"],
   },
   {
-    id: 'under-the-awning', target: 'de', language: 'German', title: "Unter dem Vordach",
+    id: 'under-the-awning', target: 'de', language: 'German', title: "Der letzte Tropfen",
     study: { level: 'A2', title: "A terrain of light" },
     pages: [
-      "In Hamburg regnet es. Nora wartet vor dem Fotoladen. Unter dem Vordach ist noch Platz.",
-      "„Hast du lange gewartet?“ Sie schüttelt den Kopf und zieht ein Foto aus ihrer Mappe.",
-      "Auf dem Foto glänzen Tropfen auf einer Schulter. „Und ich dachte, du magst keinen Regen.“ Nora lacht.",
-      "Sie spannt ihren Schirm auf. „Kommst du mit?“",
+      "Draußen regnet es. Im Atelier hängt Nora ihren nassen Mantel an die Tür. Ich lege die Kamera weg.",
+      "„Schon fertig?“ Nora holt eine kleine Sprühflasche. Am Fenster zeigt sie mir, wie die Tropfen im Licht glänzen.",
+      "Sie stellt sich vor das Fenster. „Ich möchte ein Aktfoto. Nur meine Schulter, ganz nah.“ Ich nehme die Kamera wieder in die Hand.",
+      "Nora steht nackt mit dem Rücken zu mir. Ein Tropfen läuft über ihre Schulter. „Jetzt! Bevor er runterfällt.“",
     ],
-    missingWord: "mit", choices: ["mit","an","aus"],
+    missingWord: "Schulter", choices: ["Tasche","Schulter","Wange"],
   },
   {
-    id: 'one-more-track', target: 'ru', language: 'Russian', title: "Сторона Б",
+    id: 'one-more-track', target: 'ru', language: 'Russian', title: "Пока играет пластинка",
     study: { level: 'B1', title: "The shape of quiet" },
     pages: [
-      "Вера уже перевернула табличку на двери магазина, но для меня ставит ещё одну пластинку.",
-      "«Послушай, как здесь слышно дыхание». Я подхожу ближе. Теперь я слышу и её дыхание.",
-      "Из конверта выпадает фотография. На ней женщина лежит в узкой полосе света. Мы молчим до конца песни.",
-      "Вера кладёт руку на проигрыватель. «Можно я тебя поцелую?»",
+      "Вера листает мой альбом. На каждом рисунке — пустой стул. «А людей ты рисуешь?» Она смотрит прямо на меня.",
+      "Она ставит пластинку. «У тебя есть время, пока играет эта сторона». Я открываю альбом на чистой странице.",
+      "Вера замечает узкую полоску солнца на полу и расстилает там тёмное одеяло. «Я хочу позировать без одежды. Отсюда тебе видно?»",
+      "Вера лежит обнажённая, спиной ко мне. Я беру уголь. «С чего начнёшь?» — спрашивает она. «С твоей руки».",
     ],
-    missingWord: "поцелую", choices: ["провожу","позову","поцелую"],
+    missingWord: "руки", choices: ["руки","тени","спины"],
   },
   {
-    id: 'half-a-stop', target: 'ko', language: 'Korean', title: "두 번째 의자",
+    id: 'half-a-stop', target: 'ko', language: 'Korean', title: "두 가지 빛",
     study: { level: 'B1', title: "An impossible temperature" },
     pages: [
-      "서울의 작은 암실. 지윤 씨가 불을 켜자 탁자 위에 사진 두 장이 보여요.",
-      "“둘 중에 어느 쪽이 더 따뜻해 보여요?” 저는 잠깐 고민하다가 왼쪽 사진을 골라요.",
-      "같은 사람의 뒷모습인데, 한 장은 보랏빛이고 다른 한 장은 얼굴에 주황빛이 돌아요. 지윤 씨도 왼쪽을 골랐대요.",
-      "지윤 씨가 의자 하나를 더 꺼내요. “조금 더 있다 갈래요?”",
+      "서울의 작은 사진관에서 지윤 씨가 조명 두 개를 켜요. 보라색과 주황색 빛이 하얀 벽에 겹쳐요.",
+      "“오늘은 제가 찍힐래요.” 늘 카메라 뒤에 있던 지윤 씨가 제 손에 카메라를 쥐여 줘요.",
+      "“누드 사진을 찍어 보고 싶어요. 등에는 보라색 빛이, 얼굴에는 주황색 빛이 닿게 해 주세요.” 저는 조명을 옮겨요.",
+      "지윤 씨가 옷을 벗고 등을 보인 채 서요. 고개를 살짝 돌리자 옆얼굴이 환해져요. “지금 찍어 주세요.”",
     ],
-    missingWord: "갈래요", choices: ["볼까요","갈래요","왔어요"],
+    missingWord: "지금", choices: ["다시","지금","멀리"],
   },
   {
-    id: 'tide-table', target: 'fr', language: 'French', title: "À l’envers",
+    id: 'tide-table', target: 'fr', language: 'French', title: "La deuxième silhouette",
     study: { level: 'B2', title: "Where the world doubles" },
     pages: [
-      "Dans son atelier à Arles, Camille me tend un tirage à l’envers. Je le prends pour un ciel d’orage avant d’y reconnaître un reflet.",
-      "Je retourne la photo. « Tu la préfères dans quel sens ? » Elle laisse passer un instant. « Ça dépend de qui la regarde. »",
-      "Une femme se tient au bord de l’eau. J’avoue à Camille que j’aimerais surtout savoir qui tenait l’appareil. « Enfin une question qui m’intéresse. »",
-      "Elle entoure une date au crayon. « Si je t’y emmenais dimanche, tu viendrais pour la lumière ou pour moi ? »",
+      "À l’aube, Camille m’emmène au bord d’un étang de Camargue. J’ai apporté deux objectifs. Elle, une robe verte et une serviette.",
+      "Elle me fait baisser l’appareil jusqu’à ce que le ciel et son reflet occupent chacun la moitié du cadre. « Tu vois pourquoi je voulais venir si tôt ? »",
+      "Camille retire ses sandales. « J’aimerais poser nue, de dos. Mais si tu me coupes les pieds, tu perds aussi mon reflet. » Je recule d’un pas.",
+      "Elle pose nue sur la rive. L’eau est si calme que sa silhouette s’y dessine une seconde fois. Sans se retourner, elle demande : « Tu nous vois toutes les deux ? »",
     ],
-    missingWord: "lumière", choices: ["route","lumière","marée"],
+    missingWord: "deux", choices: ["deux","nuits","rives"],
   },
 ]
 
 export function bookArt(book: PictureBook, panel: string | number) {
   const collection = book.study ? 'after-hours' : 'first-stories'
-  return `/worlds/${collection}/${book.id}-${panel}.webp`
+  const suffix = book.study && panel === book.pages.length ? 'study' : panel
+  return `/worlds/${collection}/${book.id}-${suffix}.webp`
 }

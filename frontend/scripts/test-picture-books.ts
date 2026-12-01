@@ -15,7 +15,8 @@ for (const book of pictureBooks) {
   assert.ok(book.missingWord.trim() && book.choices.includes(book.missingWord), book.id)
   assert.equal(book.choices.length, new Set(book.choices).size, book.id)
   assert.equal(book.pages.at(-1)!.split(book.missingWord).length, 2, `${book.id}: one exact blank`)
-  for (const suffix of ['cover', ...book.pages.map((_, i) => String(i + 1)), ...(book.study ? ['study'] : [])]) {
+  if (book.study) assert.ok(bookArt(book, book.pages.length).endsWith('-study.webp'), `${book.id}: the last page is the nude portrait`)
+  for (const suffix of ['cover', ...book.pages.map((_, i) => i + 1)]) {
     const path = `public${bookArt(book, suffix)}`
     assert.ok(existsSync(path), path)
     const bytes = readFileSync(path)

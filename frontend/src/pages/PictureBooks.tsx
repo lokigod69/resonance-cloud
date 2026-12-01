@@ -91,22 +91,18 @@ function MissingWord({ book }: { book: PictureBook }) {
 
 function Illustration({ book, page }: { book: PictureBook; page: number }) {
   const { t } = useTranslation()
-  const [original, setOriginal] = useState(false)
   const [failed, setFailed] = useState(false)
-  if (!book.study || page !== 2) {
+  if (!book.study || page !== book.pages.length - 1) {
     return <img className="worlds-panel" src={bookArt(book, page + 1)} width="640" height="640" alt="" />
   }
   return <figure className="worlds-study">
-    <img key={original ? 'original' : 'companion'} id="worlds-print" className="worlds-panel" src={bookArt(book, original ? 'study' : page + 1)}
-      alt={original ? t(`worlds.art.${book.id}`) : ''} width="640" height="640"
-      onError={original ? () => { setOriginal(false); setFailed(true) } : undefined} />
+    {failed ? <div className="worlds-art-error" role="status">
+      <p>{t('worlds.artFailed')}</p>
+      <button type="button" onClick={() => setFailed(false)}>{t('common.retry')}</button>
+    </div> : <img className="worlds-panel" src={bookArt(book, page + 1)} width="640" height="640"
+      alt={t(`worlds.art.${book.id}`)} onError={() => setFailed(true)} />}
     <figcaption>
-      {original && <span>NUDECUDE · <cite lang="en">{book.study.title}</cite></span>}
-      <button type="button" aria-controls="worlds-print" onClick={() => { setFailed(false); setOriginal(!original) }}>
-        {original ? t('worlds.coverStudy') : failed ? t('common.retry') : t('worlds.showStudy')}
-      </button>
-      {failed && <span role="status">{t('worlds.artFailed')}</span>}
-      <span className="sr-only" role="status" aria-atomic="true">{original ? t(`worlds.art.${book.id}`) : ''}</span>
+      <span>NUDECUDE · <cite lang="en">{book.study.title}</cite></span>
     </figcaption>
   </figure>
 }
@@ -137,7 +133,10 @@ function Reader({ book, bookmark }: { book: PictureBook; bookmark: string }) {
       <div className="worlds-spread">
         {!practice && <Illustration key={page} book={book} page={page} />}
         <div className="worlds-copy">
-          <p ref={heading} tabIndex={-1} className="worlds-count">{t('worlds.page', { page: page + 1, total: book.pages.length })}</p>
+          <p ref={heading} tabIndex={-1} className="worlds-count">
+            {t('worlds.page', { page: page + 1, total: book.pages.length })}
+            {book.study && last && !practice && <span className="sr-only">. {t(`worlds.art.${book.id}`)}</span>}
+          </p>
           {practice ? <MissingWord book={book} /> : <>
             <p className="worlds-passage" lang={book.target}>{book.pages[page]}</p>
             {locale !== book.target && <>
@@ -149,7 +148,9 @@ function Reader({ book, bookmark }: { book: PictureBook; bookmark: string }) {
           </>}
           <div className="worlds-actions worlds-turn">
             {page > 0 && <button aria-label={t('worlds.previous')} onClick={() => go(page - 1)}><ChevronLeft aria-hidden="true" /></button>}
-            {!last && <button className="worlds-primary" onClick={() => go(page + 1)}>{t('worlds.next')} <ChevronRight aria-hidden="true" /></button>}
+            {!last && <button className="worlds-primary" onClick={() => go(page + 1)}>
+              {book.study && page === book.pages.length - 2 ? t('worlds.finalPortrait') : t('worlds.next')} <ChevronRight aria-hidden="true" />
+            </button>}
             {last && !practice && <button className="worlds-primary" onClick={() => { setMeaningOpen(false); setPractice(true) }}>{t('worlds.recall')}</button>}
             {last && <button onClick={() => go(0)}>{t('worlds.reread')}</button>}
           </div>
@@ -169,7 +170,8 @@ export default function PictureBooks() {
   const starter = !adult && pictureBooks.find(book => !book.study && book.language === params.get('language'))
   if (!bookId && starter) return <Navigate replace to={`${shelf}/${starter.id}`} />
   if (bookId && !selected) return <Navigate replace to={shelf} />
-  const bookmark = `lingwave.worlds.v1.${user?.id ?? 'guest'}.${selected?.id}`
+  const edition = selected?.study ? 'v2' : 'v1'
+  const bookmark = `lingwave.worlds.${edition}.${user?.id ?? 'guest'}.${selected?.id}`
   return (
     <main className={`worlds-shell${adult ? ' worlds-after-hours' : ''}`}>
       <nav className="worlds-nav">
