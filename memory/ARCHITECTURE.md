@@ -3,7 +3,7 @@ Last verified: 2026-09-07 for the hardening additions below; 2026-09-25 for the 
 
 ## Worlds reader
 
-The signed-in Worlds reader loads at `/today/worlds/:bookId?`. Today opens a first story in the selected course when one exists. The shelf at `?collection=after-hours` contains the adult series. `frontend/src/data/worlds/books.ts` owns the target passages, level and study title where applicable, plus a final recall prompt for each book. Page meanings load by base language. Static WebPs live under `frontend/public/worlds/{first-stories,after-hours}/`. Only pressing the study button requests the original. Each page visit starts with its covered illustration. The device-local bookmark stores only the page, keyed by learner and book.
+The signed-in Worlds reader loads at `/today/worlds/:bookId?`. Today opens a first story in the selected course when one exists. The shelf at `?collection=after-hours` contains the adult series. `frontend/src/data/worlds/books.ts` owns the target passages, level and study title where applicable, plus a final recall prompt for each book. Page meanings load by base language. Static WebPs live under `frontend/public/worlds/{first-stories,after-hours}/`. The last page of each After Hours book loads its original NUDECUDE portrait as the illustration. Recall follows the ending. The device-local bookmark is scoped to learner, book and edition so old page numbers cannot drop a reader into a rewritten ending.
 
 ## September 7 architecture additions
 

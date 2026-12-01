@@ -475,4 +475,8 @@ Keep working rules in AGENTS and the feature/skill/check map in frontend/README.
 
 ## 2026-12-02 — Adult Worlds editions
 
-- Let learners choose After Hours from the bookshelf. Each romance ends in a line someone might use on a date. The original NUDECUDE photograph opens by deliberate choice on the third page and closes on navigation. The reader can complete the exercise with either illustration. The owner deferred saving story lines to Word Stream pending further review.
+- Let learners choose After Hours from the bookshelf. Each romance ends in a line someone might use on a date. The original NUDECUDE photograph opens by deliberate choice on the third page and closes on navigation. The reader can complete the exercise with either illustration. The owner deferred saving story lines to Word Stream pending further review. The optional third-page presentation was superseded by the owner's correction below.
+
+## 2026-12-02 — The portrait is the ending
+
+- After Hours follows the sitter through the decision to pose and the making of her portrait. Turning the final page displays the credited nude study automatically. The adult shelf describes the ending, and the preceding page names the portrait on its page-turn button. Rewritten adult books get a fresh bookmark edition. Recall still follows the story.

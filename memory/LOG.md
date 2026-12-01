@@ -2,6 +2,14 @@
 Newest first. Append-only — entries are never rewritten.
 When this file exceeds ~300 lines, move the oldest half to `archive/log-2026.md`.
 
+## 2026-12-02 — The sitter and the finished portrait
+
+The owner asked for the nude sitting to be the ending of all five After Hours stories. `6dcf8ded` rewrote the four pages and twelve meaning editions, replaced the covers and lead-in scenes, and made the credited NUDECUDE work the ordinary fourth illustration. The adult shelf and preceding page identify the destination. Existing book URLs work; the new adult bookmark edition starts previous readers on page one and resumes new readers at their last page. The ten first stories retain their bookmarks. Word Stream remains on hold.
+
+`54d51cd9` replaced the German shoulder close-up with Nora's full-figure body-paint sitting in *Gelb auf Schwarz*. Its published original, *A line, still living*, has a distinct image filename so the older exhibition credit and file remain a valid pair. The other sittings are a firefly portrait, a charcoal drawing, a two-light studio portrait and a reflected figure in the Camargue. The edition serves 25 image files totaling 863,620 bytes.
+
+Independent Codex review passed the revised stories after the Spanish gaze and mobile focus assertion were corrected. The additional review of Nora's replacement passed. The catalog test now independently checks each final image against the publisher's SHA-256. Five real-component browser scenarios passed 125 assertions at 320, 390 and 1440 pixels. The test covers all five page turns into the portrait, recall, adult-edition bookmarks and image retry. Visually inspected each ending. Build passed and all 32 offline suites passed with five existing exclusions. Native-speaking editors, physical iPhone and VoiceOver testing remain pending.
+
 ## 2026-12-02 — After Hours
 
 App commit `448e3cda` adds five four-page photographic romances at `/today/worlds?collection=after-hours`. Spanish A1, German A2, Russian B1, Korean B1 and French B2 each teach an invitation and finish with optional in-book recall. French fills the unspecified fifth slot. All twelve base languages have page meanings, controls and descriptions. The owner deferred Word Stream. No narration or worker runs were needed.
