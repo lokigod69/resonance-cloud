@@ -5,6 +5,17 @@ import type { TranslationMessages } from '../translations'
 
 const messages = {
   "worlds.shelf": "Cuentos ilustrados",
+  "worlds.afterHours": "Después del cierre",
+  "worlds.firstStories": "Primeras historias",
+  "worlds.afterIntro": "Cinco historias de coqueteo. En cada una puedes ver un estudio de desnudo de la colección de fotografías creadas con IA de NUDECUDE.",
+  "worlds.showStudy": "Ver el estudio de desnudo",
+  "worlds.coverStudy": "Cerrar el estudio",
+  "worlds.artFailed": "No se pudo cargar la imagen.",
+  "worlds.art.two-seats": "Una mujer está sentada en el pasto al anochecer, rodeada de luces amarillas.",
+  "worlds.art.under-the-awning": "En blanco y negro, unas gotas de agua brillan sobre un hombro desnudo.",
+  "worlds.art.one-more-track": "Una mujer de espaldas está recostada en una estrecha franja de luz.",
+  "worlds.art.half-a-stop": "Un perfil naranja y una espalda iluminada de violeta contra un fondo oscuro.",
+  "worlds.art.tide-table": "Una mujer está de espaldas en la orilla. Su figura se refleja en el agua quieta.",
   "worlds.blank": "palabra que falta",
   "worlds.page": "Página {page} de {total}",
   "worlds.next": "Página siguiente",

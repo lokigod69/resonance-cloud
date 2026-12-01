@@ -5,6 +5,17 @@ import type { TranslationMessages } from '../translations'
 
 const messages = {
   "worlds.shelf": "Buku cerita bergambar",
+  "worlds.afterHours": "Selepas jam kerja",
+  "worlds.firstStories": "Cerita pertama",
+  "worlds.afterIntro": "Lima kisah pendek tentang jatuh hati. Di setiap cerita, kamu bisa melihat studi figur telanjang dari koleksi foto buatan AI milik NUDECUDE.",
+  "worlds.showStudy": "Lihat studi figur telanjang",
+  "worlds.coverStudy": "Tutup karya",
+  "worlds.artFailed": "Gambar gagal dimuat.",
+  "worlds.art.two-seats": "Seorang perempuan duduk di rerumputan saat senja, dikelilingi cahaya kuning.",
+  "worlds.art.under-the-awning": "Tetesan air berkilau di bahu telanjang dalam foto hitam putih.",
+  "worlds.art.one-more-track": "Seorang perempuan berbaring membelakangi kita di sebidang cahaya yang sempit.",
+  "worlds.art.half-a-stop": "Punggung bermandikan cahaya ungu dan wajah tampak samping berwarna jingga dengan latar gelap.",
+  "worlds.art.tide-table": "Seorang perempuan berdiri membelakangi kita di tepi air. Bayangannya terpantul di air yang tenang.",
   "worlds.blank": "kata yang hilang",
   "worlds.page": "Halaman {page} dari {total}",
   "worlds.next": "Halaman berikutnya",

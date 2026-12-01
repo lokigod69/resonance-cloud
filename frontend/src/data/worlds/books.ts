@@ -5,6 +5,7 @@ export interface PictureBook {
   target: Locale
   language: string
   title: string
+  study?: { level: 'A1' | 'A2' | 'B1' | 'B2'; title: string }
   pages: string[]
   missingWord: string
   choices: string[]
@@ -112,4 +113,64 @@ export const pictureBooks: PictureBook[] = [
     ],
     missingWord: "iring", choices: ["iro","iring","ilaga"],
   },
+  {
+    id: 'two-seats', target: 'es', language: 'Spanish', title: "Dos sillas",
+    study: { level: 'A1', title: "The distance between lights" },
+    pages: [
+      "Inés tiene dos sillas en la azotea. «¿Ves bien desde aquí?»",
+      "Pone su abrigo en una silla. «¿Y yo?», le pregunto.",
+      "Me enseña una foto. Es de noche. Hay luces en el pasto. «Así empieza la película».",
+      "Inés quita el abrigo. «¿Te sientas conmigo?»",
+    ],
+    missingWord: "conmigo", choices: ["aquí","conmigo","mañana"],
+  },
+  {
+    id: 'under-the-awning', target: 'de', language: 'German', title: "Unter dem Vordach",
+    study: { level: 'A2', title: "A terrain of light" },
+    pages: [
+      "In Hamburg regnet es. Nora wartet vor dem Fotoladen. Unter dem Vordach ist noch Platz.",
+      "„Hast du lange gewartet?“ Sie schüttelt den Kopf und zieht ein Foto aus ihrer Mappe.",
+      "Auf dem Foto glänzen Tropfen auf einer Schulter. „Und ich dachte, du magst keinen Regen.“ Nora lacht.",
+      "Sie spannt ihren Schirm auf. „Kommst du mit?“",
+    ],
+    missingWord: "mit", choices: ["mit","an","aus"],
+  },
+  {
+    id: 'one-more-track', target: 'ru', language: 'Russian', title: "Сторона Б",
+    study: { level: 'B1', title: "The shape of quiet" },
+    pages: [
+      "Вера уже перевернула табличку на двери магазина, но для меня ставит ещё одну пластинку.",
+      "«Послушай, как здесь слышно дыхание». Я подхожу ближе. Теперь я слышу и её дыхание.",
+      "Из конверта выпадает фотография. На ней женщина лежит в узкой полосе света. Мы молчим до конца песни.",
+      "Вера кладёт руку на проигрыватель. «Можно я тебя поцелую?»",
+    ],
+    missingWord: "поцелую", choices: ["провожу","позову","поцелую"],
+  },
+  {
+    id: 'half-a-stop', target: 'ko', language: 'Korean', title: "두 번째 의자",
+    study: { level: 'B1', title: "An impossible temperature" },
+    pages: [
+      "서울의 작은 암실. 지윤 씨가 불을 켜자 탁자 위에 사진 두 장이 보여요.",
+      "“둘 중에 어느 쪽이 더 따뜻해 보여요?” 저는 잠깐 고민하다가 왼쪽 사진을 골라요.",
+      "같은 사람의 뒷모습인데, 한 장은 보랏빛이고 다른 한 장은 얼굴에 주황빛이 돌아요. 지윤 씨도 왼쪽을 골랐대요.",
+      "지윤 씨가 의자 하나를 더 꺼내요. “조금 더 있다 갈래요?”",
+    ],
+    missingWord: "갈래요", choices: ["볼까요","갈래요","왔어요"],
+  },
+  {
+    id: 'tide-table', target: 'fr', language: 'French', title: "À l’envers",
+    study: { level: 'B2', title: "Where the world doubles" },
+    pages: [
+      "Dans son atelier à Arles, Camille me tend un tirage à l’envers. Je le prends pour un ciel d’orage avant d’y reconnaître un reflet.",
+      "Je retourne la photo. « Tu la préfères dans quel sens ? » Elle laisse passer un instant. « Ça dépend de qui la regarde. »",
+      "Une femme se tient au bord de l’eau. J’avoue à Camille que j’aimerais surtout savoir qui tenait l’appareil. « Enfin une question qui m’intéresse. »",
+      "Elle entoure une date au crayon. « Si je t’y emmenais dimanche, tu viendrais pour la lumière ou pour moi ? »",
+    ],
+    missingWord: "lumière", choices: ["route","lumière","marée"],
+  },
 ]
+
+export function bookArt(book: PictureBook, panel: string | number) {
+  const collection = book.study ? 'after-hours' : 'first-stories'
+  return `/worlds/${collection}/${book.id}-${panel}.webp`
+}

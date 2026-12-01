@@ -685,7 +685,7 @@ export const FIXTURES: Fixture[] = [
       await waitFor('unknown route recovers to shelf', () => qa('.worlds-shelf a').length === 10)
       await waitFor('first cover', () => q<HTMLImageElement>('.worlds-shelf img')?.naturalWidth)
       await shot('shelf')
-      for (const book of pictureBooks) {
+      for (const book of pictureBooks.filter(book => !book.study)) {
         q<HTMLAnchorElement>(`.worlds-shelf a[href$="/${book.id}"]`)!.click()
         for (let i = 0; i < book.pages.length; i++) {
           await waitFor('page text', () => textOf(q('.worlds-passage')) === book.pages[i])
@@ -704,6 +704,84 @@ export const FIXTURES: Fixture[] = [
         q<HTMLAnchorElement>('.worlds-nav a:last-child')!.click()
         await waitFor('shelf', () => qa('.worlds-shelf a').length === 10)
       }
+    },
+  },
+  {
+    id: 'worlds-after-hours-390', name: 'Five romances, optional art, translated pages and recall on a phone',
+    viewport: MOBILE, scenario: { route: '/today/worlds?language=Russian', baseLanguage: 'English' },
+    async run(ctx) {
+      await waitFor('first stories shelf', () => qa('.worlds-shelf li').length === 10)
+      ctx.check('course entry loads only first-story covers', qa<HTMLImageElement>('.worlds-shelf img').every(img => img.src.includes('/first-stories/')))
+      q<HTMLAnchorElement>('.worlds-collections a[href*="after-hours"]')!.click()
+      await waitFor('five adult stories', () => qa('.worlds-shelf li').length === 5)
+      await Promise.all(qa<HTMLImageElement>('.worlds-shelf img').map(img => img.decode()))
+      await shot('collection')
+      for (const book of pictureBooks.filter(book => book.study)) {
+        q<HTMLAnchorElement>(`.worlds-shelf a[href$="/${book.id}"]`)!.click()
+        for (let i = 0; i < book.pages.length; i++) {
+          await waitFor('story line', () => textOf(q('.worlds-passage')) === book.pages[i])
+          const img = q<HTMLImageElement>('.worlds-panel')!
+          await img.decode()
+          ctx.check(`${book.id} page ${i + 1} displayed`, img.naturalWidth > 300 && img.src.endsWith(`-${i + 1}.webp`))
+          if (i === 0 && book.id === 'two-seats') await shot('opening')
+          q<HTMLButtonElement>('.worlds-meaning-toggle')!.click()
+          await waitFor('English meaning', () => textOf(q('.worlds-meaning')).length > 14)
+          if (i === 2) {
+            const study = () => q<HTMLButtonElement>('.worlds-study button')!
+            ctx.check(`${book.id} reader requests study explicitly`, textOf(study()) === 'View nude study')
+            study().click()
+            const opened = await waitFor('original', () => q<HTMLImageElement>('img[src$="-study.webp"]'))
+            await opened.decode()
+            ctx.check(`${book.id} accessible original`, opened.alt.length > 20 && opened.naturalWidth > 300)
+            ctx.check(`${book.id} announces the requested artwork`, textOf(q('.worlds-study [role="status"]')) === opened.alt)
+            if (book.id === 'half-a-stop') await shot('study')
+            study().click()
+            await waitFor('companion restored', () => q<HTMLImageElement>('img[src$="-3.webp"]'))
+            study().click()
+            await waitFor('original reopened', () => q('img[src$="-study.webp"]'))
+          }
+          if (i === 3) {
+            q<HTMLButtonElement>('.worlds-turn button:first-child')!.click()
+            await waitFor('returning to art starts covered', () => q('img[src$="-3.webp"]'))
+            q<HTMLButtonElement>('.worlds-turn .worlds-primary')!.click()
+            await waitFor('back to invitation', () => textOf(q('.worlds-passage')) === book.pages[3])
+          }
+          q<HTMLButtonElement>('.worlds-turn .worlds-primary')!.click()
+        }
+        const field = await waitFor('recall', () => q<HTMLInputElement>('.worlds-practice input'))
+        ctx.check(`${book.id} recall hides scene and answer`, !q('.worlds-panel') && !textOf(q('#worlds-cloze')).includes(book.missingWord))
+        typeInto(field, book.missingWord)
+        await pressKey('Enter', '.worlds-practice input', 13)
+        await waitFor('invitation restored', () => textOf(q('.worlds-practice strong')) === book.missingWord)
+        ctx.check(`${book.id} phone fits`, document.documentElement.scrollWidth <= innerWidth)
+        q<HTMLAnchorElement>('.worlds-nav a:last-child')!.click()
+        await waitFor('return to adult shelf', () => qa('.worlds-shelf a').length === 5)
+      }
+    },
+  },
+  {
+    id: 'worlds-after-hours-direct-1440', name: 'Bookmarked art opens clothed and practice works without viewing the original',
+    viewport: DESKTOP, scenario: { route: '/today/worlds/tide-table', baseLanguage: 'French' },
+    async run(ctx) {
+      await waitFor('direct book entry', () => textOf(q('.worlds-reader h1')) === 'À l’envers')
+      for (let i = 2; i <= 3; i++) {
+        q<HTMLButtonElement>('.worlds-turn .worlds-primary')!.click()
+        await waitFor('new illustration', () => q<HTMLImageElement>('.worlds-panel')?.src.endsWith(`-${i}.webp`))
+      }
+      q<HTMLAnchorElement>('.worlds-nav a:last-child')!.click()
+      await waitFor('adult shelf', () => qa('.worlds-shelf a').length === 5)
+      await Promise.all(qa<HTMLImageElement>('.worlds-shelf img').map(img => img.decode()))
+      await shot('shelf-desktop')
+      q<HTMLAnchorElement>('.worlds-shelf a[href$="/tide-table"]')!.click()
+      const img = await waitFor('bookmarked study is clothed', () => q<HTMLImageElement>('.worlds-panel[src$="-3.webp"]'))
+      await img.decode()
+      ctx.check('French controls; same-language meaning hidden', !q('.worlds-meaning-toggle') && textOf(q('.worlds-study button')) === 'Voir l’étude de nu')
+      await shot('clothed-companion')
+      q<HTMLButtonElement>('.worlds-turn .worlds-primary')!.click()
+      await waitFor('page four', () => q('.worlds-panel[src$="-4.webp"]'))
+      q<HTMLButtonElement>('.worlds-turn .worlds-primary')!.click()
+      await waitFor('practice without reveal', () => q('.worlds-practice input'))
+      ctx.check('no original was fetched', !performance.getEntriesByType('resource').some(entry => entry.name.endsWith('/tide-table-study.webp')))
     },
   },
   {

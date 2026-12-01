@@ -5,6 +5,17 @@ import type { TranslationMessages } from '../translations'
 
 const messages = {
   "worlds.shelf": "Książki obrazkowe",
+  "worlds.afterHours": "Po godzinach",
+  "worlds.firstStories": "Pierwsze historie",
+  "worlds.afterIntro": "Pięć krótkich historii o flircie. W każdej możesz obejrzeć akt z kolekcji fotografii NUDECUDE stworzonych przy użyciu AI.",
+  "worlds.showStudy": "Pokaż akt",
+  "worlds.coverStudy": "Zamknij akt",
+  "worlds.artFailed": "Nie udało się wczytać zdjęcia.",
+  "worlds.art.two-seats": "O zmierzchu kobieta siedzi w trawie otoczona żółtymi światełkami.",
+  "worlds.art.under-the-awning": "Na czarno-białym zdjęciu krople wody lśnią na nagim ramieniu.",
+  "worlds.art.one-more-track": "Kobieta leży w wąskim pasie światła, tyłem do widza.",
+  "worlds.art.half-a-stop": "Plecy w fioletowym świetle i pomarańczowy profil na ciemnym tle.",
+  "worlds.art.tide-table": "Kobieta stoi na brzegu tyłem do widza. Jej postać odbija się w spokojnej wodzie.",
   "worlds.blank": "brakujące słowo",
   "worlds.page": "Strona {page} z {total}",
   "worlds.next": "Następna strona",

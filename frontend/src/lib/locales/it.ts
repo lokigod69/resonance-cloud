@@ -5,6 +5,17 @@ import type { TranslationMessages } from '../translations'
 
 const messages = {
   "worlds.shelf": "Storie illustrate",
+  "worlds.afterHours": "Dopo la chiusura",
+  "worlds.firstStories": "Prime storie",
+  "worlds.afterIntro": "Cinque brevi storie di corteggiamento. In ognuna puoi aprire uno studio di nudo dalla raccolta di fotografie create con l’IA di NUDECUDE.",
+  "worlds.showStudy": "Guarda lo studio di nudo",
+  "worlds.coverStudy": "Chiudi lo studio",
+  "worlds.artFailed": "Impossibile caricare l’immagine.",
+  "worlds.art.two-seats": "Una donna siede nell’erba al crepuscolo, circondata da luci gialle.",
+  "worlds.art.under-the-awning": "In bianco e nero, gocce d’acqua brillano su una spalla nuda.",
+  "worlds.art.one-more-track": "Una donna di spalle è distesa in una sottile striscia di luce.",
+  "worlds.art.half-a-stop": "Una schiena illuminata di viola e un profilo arancione su sfondo scuro.",
+  "worlds.art.tide-table": "Una donna è in piedi sulla riva, di spalle. Si riflette nell’acqua immobile.",
   "worlds.blank": "parola mancante",
   "worlds.page": "Pagina {page} di {total}",
   "worlds.next": "Pagina successiva",

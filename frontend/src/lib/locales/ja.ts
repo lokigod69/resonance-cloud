@@ -5,6 +5,17 @@ import type { TranslationMessages } from '../translations'
 
 const messages = {
   "worlds.shelf": "絵本",
+  "worlds.afterHours": "閉店のあとで",
+  "worlds.firstStories": "はじめての物語",
+  "worlds.afterIntro": "恋の予感を描く五つの短編。各話で、NUDECUDEのAI生成写真コレクションからヌード作品を一枚鑑賞できます。",
+  "worlds.showStudy": "ヌード作品を見る",
+  "worlds.coverStudy": "作品を閉じる",
+  "worlds.artFailed": "作品を読み込めませんでした。",
+  "worlds.art.two-seats": "夕暮れの草むらに女性が座り、黄色い光がいくつも浮かんでいる。",
+  "worlds.art.under-the-awning": "白黒写真。素肌の肩で水滴が光っている。",
+  "worlds.art.one-more-track": "細い光の帯の中に、こちらに背を向けた女性が横たわっている。",
+  "worlds.art.half-a-stop": "暗い背景に、紫色の光を受けた背中と、橙色に照らされた横顔が浮かぶ。",
+  "worlds.art.tide-table": "水辺に背を向けて立つ女性の姿が、静かな水面に映っている。",
   "worlds.blank": "空欄",
   "worlds.page": "全{total}ページ中{page}ページ",
   "worlds.next": "次のページ",

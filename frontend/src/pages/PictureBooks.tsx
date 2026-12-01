@@ -1,14 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
 import { BookOpen, ChevronLeft, ChevronRight } from 'lucide-react'
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
-import { pictureBooks, type PictureBook } from '@/data/worlds/books'
+import { bookArt, pictureBooks, type PictureBook } from '@/data/worlds/books'
 import { useAuth } from '@/hooks/useAuth'
 import { useTranslation } from '@/hooks/useTranslation'
 import type { Locale } from '@/lib/translations'
 import './PictureBooks.css'
 
 const shelf = '/today/worlds'
-const art = '/worlds/first-stories'
+const adultShelf = `${shelf}?collection=after-hours`
 const meaningPacks = import.meta.glob<Record<string, string[]>>('../data/worlds/meanings/*.json', { import: 'default' })
 
 function readBookmark(key: string, total: number) {
@@ -89,6 +89,28 @@ function MissingWord({ book }: { book: PictureBook }) {
   )
 }
 
+function Illustration({ book, page }: { book: PictureBook; page: number }) {
+  const { t } = useTranslation()
+  const [original, setOriginal] = useState(false)
+  const [failed, setFailed] = useState(false)
+  if (!book.study || page !== 2) {
+    return <img className="worlds-panel" src={bookArt(book, page + 1)} width="640" height="640" alt="" />
+  }
+  return <figure className="worlds-study">
+    <img key={original ? 'original' : 'companion'} id="worlds-print" className="worlds-panel" src={bookArt(book, original ? 'study' : page + 1)}
+      alt={original ? t(`worlds.art.${book.id}`) : ''} width="640" height="640"
+      onError={original ? () => { setOriginal(false); setFailed(true) } : undefined} />
+    <figcaption>
+      {original && <span>NUDECUDE · <cite lang="en">{book.study.title}</cite></span>}
+      <button type="button" aria-controls="worlds-print" onClick={() => { setFailed(false); setOriginal(!original) }}>
+        {original ? t('worlds.coverStudy') : failed ? t('common.retry') : t('worlds.showStudy')}
+      </button>
+      {failed && <span role="status">{t('worlds.artFailed')}</span>}
+      <span className="sr-only" role="status" aria-atomic="true">{original ? t(`worlds.art.${book.id}`) : ''}</span>
+    </figcaption>
+  </figure>
+}
+
 function Reader({ book, bookmark }: { book: PictureBook; bookmark: string }) {
   const { t, locale } = useTranslation()
   const [page, setPage] = useState(() => readBookmark(bookmark, book.pages.length))
@@ -109,11 +131,11 @@ function Reader({ book, bookmark }: { book: PictureBook; bookmark: string }) {
   return (
     <article className="worlds-reader">
       <header>
-        <span className="worlds-language">{t(`today.language.${book.language}`)}</span>
+        <span className="worlds-language">{t(`today.language.${book.language}`)}{book.study && ` · ${book.study.level}`}</span>
         {practice ? <h1>{t('worlds.recall')}</h1> : <h1 lang={book.target}>{book.title}</h1>}
       </header>
       <div className="worlds-spread">
-        {!practice && <img className="worlds-panel" src={`${art}/${book.id}-${page + 1}.webp`} width="640" height="640" alt="" />}
+        {!practice && <Illustration key={page} book={book} page={page} />}
         <div className="worlds-copy">
           <p ref={heading} tabIndex={-1} className="worlds-count">{t('worlds.page', { page: page + 1, total: book.pages.length })}</p>
           {practice ? <MissingWord book={book} /> : <>
@@ -143,22 +165,28 @@ export default function PictureBooks() {
   const { user } = useAuth()
   const { t } = useTranslation()
   const selected = pictureBooks.find(book => book.id === bookId)
-  const starter = pictureBooks.find(book => book.language === params.get('language'))
+  const adult = selected ? !!selected.study : params.get('collection') === 'after-hours'
+  const starter = !adult && pictureBooks.find(book => !book.study && book.language === params.get('language'))
   if (!bookId && starter) return <Navigate replace to={`${shelf}/${starter.id}`} />
   if (bookId && !selected) return <Navigate replace to={shelf} />
   const bookmark = `lingwave.worlds.v1.${user?.id ?? 'guest'}.${selected?.id}`
   return (
-    <main className="worlds-shell">
+    <main className={`worlds-shell${adult ? ' worlds-after-hours' : ''}`}>
       <nav className="worlds-nav">
         <Link to="/today"><ChevronLeft aria-hidden="true" />{t('nav.today')}</Link>
-        {selected && <Link to={shelf}><BookOpen aria-hidden="true" />{t('worlds.shelf')}</Link>}
+        {selected && <Link to={adult ? adultShelf : shelf}><BookOpen aria-hidden="true" />{adult ? t('worlds.afterHours') : t('worlds.shelf')}</Link>}
       </nav>
       {selected ? <Reader key={bookmark} book={selected} bookmark={bookmark} /> : <>
-        <h1>{t('worlds.shelf')}</h1>
-        <ul className="worlds-shelf">{pictureBooks.map(book => <li key={book.id}>
+        <div className="worlds-collections">
+          <Link to={shelf} aria-current={!adult ? 'page' : undefined}>{t('worlds.firstStories')}</Link>
+          <Link to={adultShelf} aria-current={adult ? 'page' : undefined}>{t('worlds.afterHours')}</Link>
+        </div>
+        <h1>{adult ? t('worlds.afterHours') : t('worlds.shelf')}</h1>
+        {adult && <p className="worlds-intro">{t('worlds.afterIntro')}</p>}
+        <ul className="worlds-shelf">{pictureBooks.filter(book => !!book.study === adult).map(book => <li key={book.id}>
           <Link to={`${shelf}/${book.id}`}>
-            <img src={`${art}/${book.id}-cover.webp`} width="192" height="192" alt="" loading="lazy" />
-            <span className="worlds-language">{t(`today.language.${book.language}`)}</span>
+            <img src={bookArt(book, 'cover')} width="192" height="192" alt="" loading="lazy" />
+            <span className="worlds-language">{t(`today.language.${book.language}`)}{book.study && ` · ${book.study.level}`}</span>
             <strong lang={book.target}>{book.title}</strong>
           </Link>
         </li>)}</ul>

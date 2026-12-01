@@ -5,6 +5,17 @@ import type { TranslationMessages } from '../translations'
 
 const messages = {
   "worlds.shelf": "그림책",
+  "worlds.afterHours": "문을 닫은 뒤",
+  "worlds.firstStories": "첫 이야기",
+  "worlds.afterIntro": "설렘을 담은 짧은 이야기 다섯 편. 각 이야기에서 NUDECUDE의 AI 사진 컬렉션에 담긴 누드 작품을 감상할 수 있어요.",
+  "worlds.showStudy": "누드 작품 보기",
+  "worlds.coverStudy": "작품 닫기",
+  "worlds.artFailed": "작품을 불러오지 못했어요.",
+  "worlds.art.two-seats": "해 질 무렵, 풀밭에 앉은 여성을 노란 불빛이 둘러싸고 있어요.",
+  "worlds.art.under-the-awning": "흑백 사진 속 맨 어깨 위로 물방울이 반짝여요.",
+  "worlds.art.one-more-track": "좁은 빛줄기 안에 여성이 등을 보인 채 누워 있어요.",
+  "worlds.art.half-a-stop": "어두운 배경에 보랏빛 등과 주황빛 옆얼굴이 보여요.",
+  "worlds.art.tide-table": "물가에 등을 보이고 선 여성의 모습이 잔잔한 수면에 비쳐요.",
   "worlds.blank": "빈칸",
   "worlds.page": "전체 {total}쪽 중 {page}쪽",
   "worlds.next": "다음 쪽",

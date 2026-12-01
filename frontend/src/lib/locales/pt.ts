@@ -5,6 +5,17 @@ import type { TranslationMessages } from '../translations'
 
 const messages = {
   "worlds.shelf": "Histórias ilustradas",
+  "worlds.afterHours": "Depois do expediente",
+  "worlds.firstStories": "Primeiras histórias",
+  "worlds.afterIntro": "Cinco histórias de flerte. Em cada uma, você pode ver um estudo de nu da coleção de fotografias criadas por IA da NUDECUDE.",
+  "worlds.showStudy": "Ver o estudo de nu",
+  "worlds.coverStudy": "Fechar o estudo",
+  "worlds.artFailed": "Não foi possível carregar a imagem.",
+  "worlds.art.two-seats": "Uma mulher está sentada na grama ao anoitecer, cercada de luzes amarelas.",
+  "worlds.art.under-the-awning": "Em preto e branco, gotas de água brilham sobre um ombro nu.",
+  "worlds.art.one-more-track": "Uma mulher de costas está deitada em uma faixa estreita de luz.",
+  "worlds.art.half-a-stop": "Costas iluminadas em violeta e um rosto de perfil em tom alaranjado contra um fundo escuro.",
+  "worlds.art.tide-table": "Uma mulher está de costas na margem. Sua figura se reflete na água parada.",
   "worlds.blank": "palavra que falta",
   "worlds.page": "Página {page} de {total}",
   "worlds.next": "Próxima página",

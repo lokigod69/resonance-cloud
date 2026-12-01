@@ -5,6 +5,17 @@ import type { TranslationMessages } from '../translations'
 
 const messages = {
   "worlds.shelf": "Mga librong may hulagway",
+  "worlds.afterHours": "Human sa trabaho",
+  "worlds.firstStories": "Unang mga sugilanon",
+  "worlds.afterIntro": "Lima ka mugbong sugilanon bahin sa pagpanguyab. Sa matag usa, makatan-aw ka og hulagway sa hubo nga modelo gikan sa koleksiyon sa mga litrato sa NUDECUDE nga gihimo gamit ang AI.",
+  "worlds.showStudy": "Tan-awa ang hulagway sa hubo nga modelo",
+  "worlds.coverStudy": "Isira ang hulagway",
+  "worlds.artFailed": "Wala maablihi ang hulagway.",
+  "worlds.art.two-seats": "Sa kilumkilom, usa ka babaye ang naglingkod sa sagbot nga gilibotan sa dalag nga mga suga.",
+  "worlds.art.under-the-awning": "Sa itom ug puti nga litrato, naggilak ang mga tinulo sa tubig sa hubo nga abaga.",
+  "worlds.art.one-more-track": "Naghigda ang usa ka babaye nga nagtalikod kanato sa hiktin nga gilis sa kahayag.",
+  "worlds.art.half-a-stop": "Batok sa ngitngit nga palibot, biyoleta ang kahayag sa likod ug kolor kahel ang kilid sa nawong.",
+  "worlds.art.tide-table": "Usa ka babaye ang nagtalikod kanato sa daplin sa tubig. Makita ang iyang repleksiyon sa malinaw nga tubig.",
   "worlds.blank": "kulang nga pulong",
   "worlds.page": "Panid {page} sa {total}",
   "worlds.next": "Sunod nga panid",

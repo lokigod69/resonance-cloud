@@ -5,6 +5,17 @@ import type { TranslationMessages } from '../translations'
 
 const messages = {
   "worlds.shelf": "Книжки с картинками",
+  "worlds.afterHours": "После закрытия",
+  "worlds.firstStories": "Первые истории",
+  "worlds.afterIntro": "Пять коротких историй о флирте. В каждой можно открыть этюд с обнажённой натурой из коллекции фотографий NUDECUDE, созданных с помощью ИИ.",
+  "worlds.showStudy": "Посмотреть этюд с обнажённой натурой",
+  "worlds.coverStudy": "Закрыть этюд",
+  "worlds.artFailed": "Не удалось загрузить изображение.",
+  "worlds.art.two-seats": "В сумерках женщина сидит на траве среди жёлтых огоньков.",
+  "worlds.art.under-the-awning": "Чёрно-белый снимок. На обнажённом плече блестят капли воды.",
+  "worlds.art.one-more-track": "Женщина лежит спиной к зрителю в узкой полосе света.",
+  "worlds.art.half-a-stop": "На тёмном фоне спина освещена фиолетовым светом, а лицо в профиль — оранжевым.",
+  "worlds.art.tide-table": "Женщина стоит на берегу спиной к зрителю. Её фигура отражается в неподвижной воде.",
   "worlds.blank": "пропущенное слово",
   "worlds.page": "Страница {page} из {total}",
   "worlds.next": "Следующая страница",
