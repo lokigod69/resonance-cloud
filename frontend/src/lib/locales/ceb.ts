@@ -11,7 +11,7 @@ const messages = {
   "worlds.finalPortrait": "Kataposang panid · retrato sa hubo nga modelo",
   "worlds.artFailed": "Wala maablihi ang hulagway.",
   "worlds.art.two-seats": "Sa kilumkilom, usa ka babaye ang naglingkod sa sagbot nga gilibotan sa dalag nga mga suga.",
-  "worlds.art.under-the-awning": "Sa itom ug puti nga litrato, naggilak ang mga tinulo sa tubig sa hubo nga abaga.",
+  "worlds.art.under-the-awning": "Naghigda nga nagtakilid si Nora nga hubo. Ang hayag nga dalag nga mga badlis sa pintura nagsubay sa iyang bukton ug sa iyang gipiko nga bitiis.",
   "worlds.art.one-more-track": "Naghigda ang usa ka babaye nga nagtalikod kanato sa hiktin nga gilis sa kahayag.",
   "worlds.art.half-a-stop": "Batok sa ngitngit nga palibot, biyoleta ang kahayag sa likod ug kolor kahel ang kilid sa nawong.",
   "worlds.art.tide-table": "Usa ka babaye ang nagtalikod kanato sa daplin sa tubig. Makita ang iyang repleksiyon sa malinaw nga tubig.",

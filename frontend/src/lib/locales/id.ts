@@ -11,7 +11,7 @@ const messages = {
   "worlds.finalPortrait": "Halaman terakhir · potret telanjang",
   "worlds.artFailed": "Gambar gagal dimuat.",
   "worlds.art.two-seats": "Seorang perempuan duduk di rerumputan saat senja, dikelilingi cahaya kuning.",
-  "worlds.art.under-the-awning": "Tetesan air berkilau di bahu telanjang dalam foto hitam putih.",
+  "worlds.art.under-the-awning": "Nora berbaring telanjang menyamping. Sapuan cat kuning terang mengikuti bentuk lengan dan kakinya yang tertekuk.",
   "worlds.art.one-more-track": "Seorang perempuan berbaring membelakangi kita di sebidang cahaya yang sempit.",
   "worlds.art.half-a-stop": "Punggung bermandikan cahaya ungu dan wajah tampak samping berwarna jingga dengan latar gelap.",
   "worlds.art.tide-table": "Seorang perempuan berdiri membelakangi kita di tepi air. Bayangannya terpantul di air yang tenang.",

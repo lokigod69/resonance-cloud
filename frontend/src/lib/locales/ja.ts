@@ -11,7 +11,7 @@ const messages = {
   "worlds.finalPortrait": "最終ページ · ヌードポートレート",
   "worlds.artFailed": "作品を読み込めませんでした。",
   "worlds.art.two-seats": "夕暮れの草むらに女性が座り、黄色い光がいくつも浮かんでいる。",
-  "worlds.art.under-the-awning": "白黒写真。素肌の肩で水滴が光っている。",
+  "worlds.art.under-the-awning": "ノラが裸で横向きに寝ている。鮮やかな黄色の筆跡が腕と折り曲げた脚に沿って伸びている。",
   "worlds.art.one-more-track": "細い光の帯の中に、こちらに背を向けた女性が横たわっている。",
   "worlds.art.half-a-stop": "暗い背景に、紫色の光を受けた背中と、橙色に照らされた横顔が浮かぶ。",
   "worlds.art.tide-table": "水辺に背を向けて立つ女性の姿が、静かな水面に映っている。",

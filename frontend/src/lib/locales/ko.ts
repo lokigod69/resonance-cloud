@@ -11,7 +11,7 @@ const messages = {
   "worlds.finalPortrait": "마지막 장 · 누드 사진",
   "worlds.artFailed": "작품을 불러오지 못했어요.",
   "worlds.art.two-seats": "해 질 무렵, 풀밭에 앉은 여성을 노란 불빛이 둘러싸고 있어요.",
-  "worlds.art.under-the-awning": "흑백 사진 속 맨 어깨 위로 물방울이 반짝여요.",
+  "worlds.art.under-the-awning": "노라가 알몸으로 옆으로 누워 있어요. 선명한 노란 붓 자국이 팔과 구부린 다리를 따라 이어져요.",
   "worlds.art.one-more-track": "좁은 빛줄기 안에 여성이 등을 보인 채 누워 있어요.",
   "worlds.art.half-a-stop": "어두운 배경에 보랏빛 등과 주황빛 옆얼굴이 보여요.",
   "worlds.art.tide-table": "물가에 등을 보이고 선 여성의 모습이 잔잔한 수면에 비쳐요.",

@@ -726,9 +726,10 @@ export const FIXTURES: Fixture[] = [
           await waitFor('story line', () => textOf(q('.worlds-passage')) === book.pages[i].replace(/\s+/g, ' '))
           const img = q<HTMLImageElement>('.worlds-panel')!
           await img.decode()
-          ctx.check(`${book.id} page ${i + 1} image`, img.naturalWidth > 300 && img.src.endsWith(`-${last ? 'study' : i + 1}.webp`))
+          const file = last ? book.study!.file : `${book.id}-${i + 1}.webp`
+          ctx.check(`${book.id} page ${i + 1} image`, img.naturalWidth > 300 && img.src.endsWith(`/${file}`))
           if (!last) {
-            ctx.check(`${book.id} artwork waits for the ending on page ${i + 1}`, !performance.getEntriesByType('resource').some(entry => entry.name.endsWith(`/${book.id}-study.webp`)))
+            ctx.check(`${book.id} artwork waits for the ending on page ${i + 1}`, !performance.getEntriesByType('resource').some(entry => entry.name.endsWith(`/${book.study!.file}`)))
           } else {
             ctx.check(`${book.id} portrait and credit appear together`, img.alt.length > 20 && textOf(q('.worlds-study cite')) === book.study!.title)
             const counter = await waitFor('page counter receives focus', () => q('.worlds-count:focus'))

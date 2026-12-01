@@ -11,7 +11,7 @@ const messages = {
   "worlds.finalPortrait": "Ultima pagina · ritratto di nudo",
   "worlds.artFailed": "Impossibile caricare l’immagine.",
   "worlds.art.two-seats": "Una donna siede nell’erba al crepuscolo, circondata da luci gialle.",
-  "worlds.art.under-the-awning": "In bianco e nero, gocce d’acqua brillano su una spalla nuda.",
+  "worlds.art.under-the-awning": "Nora è sdraiata nuda su un fianco. Pennellate di giallo acceso seguono il braccio e la gamba piegata.",
   "worlds.art.one-more-track": "Una donna di spalle è distesa in una sottile striscia di luce.",
   "worlds.art.half-a-stop": "Una schiena illuminata di viola e un profilo arancione su sfondo scuro.",
   "worlds.art.tide-table": "Una donna è in piedi sulla riva, di spalle. Si riflette nell’acqua immobile.",

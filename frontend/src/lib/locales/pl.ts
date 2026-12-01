@@ -11,7 +11,7 @@ const messages = {
   "worlds.finalPortrait": "Ostatnia strona · akt",
   "worlds.artFailed": "Nie udało się wczytać zdjęcia.",
   "worlds.art.two-seats": "O zmierzchu kobieta siedzi w trawie otoczona żółtymi światełkami.",
-  "worlds.art.under-the-awning": "Na czarno-białym zdjęciu krople wody lśnią na nagim ramieniu.",
+  "worlds.art.under-the-awning": "Nora leży naga na boku. Jaskrawożółte pociągnięcia pędzla biegną wzdłuż ręki i zgiętej nogi.",
   "worlds.art.one-more-track": "Kobieta leży w wąskim pasie światła, tyłem do widza.",
   "worlds.art.half-a-stop": "Plecy w fioletowym świetle i pomarańczowy profil na ciemnym tle.",
   "worlds.art.tide-table": "Kobieta stoi na brzegu tyłem do widza. Jej postać odbija się w spokojnej wodzie.",

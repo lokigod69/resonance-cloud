@@ -5,7 +5,7 @@ export interface PictureBook {
   target: Locale
   language: string
   title: string
-  study?: { level: 'A1' | 'A2' | 'B1' | 'B2'; title: string }
+  study?: { level: 'A1' | 'A2' | 'B1' | 'B2'; title: string; file: string }
   pages: string[]
   missingWord: string
   choices: string[]
@@ -115,7 +115,7 @@ export const pictureBooks: PictureBook[] = [
   },
   {
     id: 'two-seats', target: 'es', language: 'Spanish', title: "Sin flash",
-    study: { level: 'A1', title: "The distance between lights" },
+    study: { level: 'A1', title: "The distance between lights", file: 'two-seats-study.webp' },
     pages: [
       "Inés y yo estamos en el jardín. Ya es de noche. Ella tiene mi cámara.",
       "Una luz amarilla pasa cerca. «¿La ves?», dice Inés. Apaga la lámpara.",
@@ -125,19 +125,19 @@ export const pictureBooks: PictureBook[] = [
     missingWord: "foto", choices: ["silla","foto","llave"],
   },
   {
-    id: 'under-the-awning', target: 'de', language: 'German', title: "Der letzte Tropfen",
-    study: { level: 'A2', title: "A terrain of light" },
+    id: 'under-the-awning', target: 'de', language: 'German', title: "Gelb auf Schwarz",
+    study: { level: 'A2', title: "A line, still living", file: 'under-the-awning-paint-study.webp' },
     pages: [
-      "Draußen regnet es. Im Atelier hängt Nora ihren nassen Mantel an die Tür. Ich lege die Kamera weg.",
-      "„Schon fertig?“ Nora holt eine kleine Sprühflasche. Am Fenster zeigt sie mir, wie die Tropfen im Licht glänzen.",
-      "Sie stellt sich vor das Fenster. „Ich möchte ein Aktfoto. Nur meine Schulter, ganz nah.“ Ich nehme die Kamera wieder in die Hand.",
-      "Nora steht nackt mit dem Rücken zu mir. Ein Tropfen läuft über ihre Schulter. „Jetzt! Bevor er runterfällt.“",
+      "Nora öffnet im Atelier einen Topf mit gelber Farbe. „Gib mir mal deine Hand.“ Sie malt mir einen Strich auf den Handrücken.",
+      "Sie hält eine schwarze Karte hinter meine Hand. „So sieht man das Gelb besser.“ Ich schaue lieber sie an.",
+      "Nora breitet ein schwarzes Tuch auf dem Boden aus. „Ich möchte nackt posieren. Die Linie male ich mir selbst.“",
+      "Nora liegt nackt auf dem Tuch. Die Farbe leuchtet auf ihrem Arm und ihrem Bein. „Siehst du jetzt die Linie?“",
     ],
-    missingWord: "Schulter", choices: ["Tasche","Schulter","Wange"],
+    missingWord: "Linie", choices: ["Hand","Linie","Karte"],
   },
   {
     id: 'one-more-track', target: 'ru', language: 'Russian', title: "Пока играет пластинка",
-    study: { level: 'B1', title: "The shape of quiet" },
+    study: { level: 'B1', title: "The shape of quiet", file: 'one-more-track-study.webp' },
     pages: [
       "Вера листает мой альбом. На каждом рисунке — пустой стул. «А людей ты рисуешь?» Она смотрит прямо на меня.",
       "Она ставит пластинку. «У тебя есть время, пока играет эта сторона». Я открываю альбом на чистой странице.",
@@ -148,7 +148,7 @@ export const pictureBooks: PictureBook[] = [
   },
   {
     id: 'half-a-stop', target: 'ko', language: 'Korean', title: "두 가지 빛",
-    study: { level: 'B1', title: "An impossible temperature" },
+    study: { level: 'B1', title: "An impossible temperature", file: 'half-a-stop-study.webp' },
     pages: [
       "서울의 작은 사진관에서 지윤 씨가 조명 두 개를 켜요. 보라색과 주황색 빛이 하얀 벽에 겹쳐요.",
       "“오늘은 제가 찍힐래요.” 늘 카메라 뒤에 있던 지윤 씨가 제 손에 카메라를 쥐여 줘요.",
@@ -159,7 +159,7 @@ export const pictureBooks: PictureBook[] = [
   },
   {
     id: 'tide-table', target: 'fr', language: 'French', title: "La deuxième silhouette",
-    study: { level: 'B2', title: "Where the world doubles" },
+    study: { level: 'B2', title: "Where the world doubles", file: 'tide-table-study.webp' },
     pages: [
       "À l’aube, Camille m’emmène au bord d’un étang de Camargue. J’ai apporté deux objectifs. Elle, une robe verte et une serviette.",
       "Elle me fait baisser l’appareil jusqu’à ce que le ciel et son reflet occupent chacun la moitié du cadre. « Tu vois pourquoi je voulais venir si tôt ? »",
@@ -172,6 +172,6 @@ export const pictureBooks: PictureBook[] = [
 
 export function bookArt(book: PictureBook, panel: string | number) {
   const collection = book.study ? 'after-hours' : 'first-stories'
-  const suffix = book.study && panel === book.pages.length ? 'study' : panel
-  return `/worlds/${collection}/${book.id}-${suffix}.webp`
+  const file = book.study && panel === book.pages.length ? book.study.file : `${book.id}-${panel}.webp`
+  return `/worlds/${collection}/${file}`
 }

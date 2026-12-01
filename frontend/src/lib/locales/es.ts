@@ -11,7 +11,7 @@ const messages = {
   "worlds.finalPortrait": "Última página · retrato de desnudo",
   "worlds.artFailed": "No se pudo cargar la imagen.",
   "worlds.art.two-seats": "Una mujer está sentada en el pasto al anochecer, rodeada de luces amarillas.",
-  "worlds.art.under-the-awning": "En blanco y negro, unas gotas de agua brillan sobre un hombro desnudo.",
+  "worlds.art.under-the-awning": "Nora está recostada desnuda de lado. Unas pinceladas de amarillo intenso recorren su brazo y su pierna flexionada.",
   "worlds.art.one-more-track": "Una mujer de espaldas está recostada en una estrecha franja de luz.",
   "worlds.art.half-a-stop": "Un perfil naranja y una espalda iluminada de violeta contra un fondo oscuro.",
   "worlds.art.tide-table": "Una mujer está de espaldas en la orilla. Su figura se refleja en el agua quieta.",

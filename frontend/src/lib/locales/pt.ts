@@ -11,7 +11,7 @@ const messages = {
   "worlds.finalPortrait": "Última página · retrato de nu",
   "worlds.artFailed": "Não foi possível carregar a imagem.",
   "worlds.art.two-seats": "Uma mulher está sentada na grama ao anoitecer, cercada de luzes amarelas.",
-  "worlds.art.under-the-awning": "Em preto e branco, gotas de água brilham sobre um ombro nu.",
+  "worlds.art.under-the-awning": "Nora está deitada nua de lado. Pinceladas de amarelo vivo acompanham o braço e a perna dobrada.",
   "worlds.art.one-more-track": "Uma mulher de costas está deitada em uma faixa estreita de luz.",
   "worlds.art.half-a-stop": "Costas iluminadas em violeta e um rosto de perfil em tom alaranjado contra um fundo escuro.",
   "worlds.art.tide-table": "Uma mulher está de costas na margem. Sua figura se reflete na água parada.",
