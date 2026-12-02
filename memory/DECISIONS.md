@@ -480,3 +480,7 @@ Keep working rules in AGENTS and the feature/skill/check map in frontend/README.
 ## 2026-12-02 — The portrait is the ending
 
 - After Hours follows the sitter through the decision to pose and the making of her portrait. Turning the final page displays the credited nude study automatically. The adult shelf describes the ending, and the preceding page names the portrait on its page-turn button. Rewritten adult books get a fresh bookmark edition. Recall still follows the story.
+
+## 2026-12-02 — A beginner entry in every After Hours language
+
+- Give each language one four-page sitting at each level from A1 to B2. The photograph determines the events leading up to the final page. Use the learner’s base language to carry the A1 narrative so a first-time reader can work on a single greeting, color or direction. Offer three word choices immediately at A1, with free typing available. Offer recall from every adult page and return the reader to the same place.

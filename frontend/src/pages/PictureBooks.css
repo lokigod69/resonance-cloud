@@ -103,9 +103,15 @@
 .worlds-collections a { min-height: 44px; display: inline-flex; align-items: center; color: var(--text-secondary); }
 .worlds-collections a[aria-current] { color: var(--text-primary); border-bottom: 2px solid var(--accent-2); }
 .worlds-intro { color: var(--text-secondary); max-width: 42rem; margin: -.6rem 0 .85rem; }
+.worlds-jump { display: flex; gap: .2rem 1.25rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.worlds-jump a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: .2em; }
+.worlds-course { border-top: 1px solid var(--border-subtle); padding-top: 1rem; margin-bottom: 1.35rem; }
+.worlds-course h2 { font-family: Georgia, serif; font-size: 1.7rem; scroll-margin-top: 1.5rem; }
+.worlds-scene { color: var(--text-secondary); line-height: 1.55; margin: .6rem 0; }
+.worlds-reading { color: var(--text-secondary); margin: -.25rem 0 .45rem; }
 .worlds-after-hours .worlds-shelf strong { font-style: italic; }
 @media (min-width: 64rem) {
-  .worlds-after-hours .worlds-shelf { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .worlds-after-hours .worlds-shelf { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 .worlds-after-hours .worlds-panel, .worlds-after-hours .worlds-shelf img { border-radius: .15rem; }
 .worlds-study { min-width: 0; margin: 0; }

@@ -1,14 +1,24 @@
+import { gradedBooks } from './gradedBooks'
 import type { Locale } from '@/lib/translations'
 
-export interface PictureBook {
+export interface WordPractice {
+  missingWord: string
+  choices: string[]
+}
+
+export interface PictureBook extends WordPractice {
   id: string
   target: Locale
   language: string
   title: string
   study?: { level: 'A1' | 'A2' | 'B1' | 'B2'; title: string; file: string }
   pages: string[]
-  missingWord: string
-  choices: string[]
+  earlierPractice?: WordPractice[]
+  reading?: string[]
+}
+
+export function practiceForPage(book: PictureBook, page: number): WordPractice | undefined {
+  return page === book.pages.length - 1 ? book : book.earlierPractice?.[page]
 }
 
 // A reading and its recall sentence share the same final page.
@@ -117,12 +127,17 @@ export const pictureBooks: PictureBook[] = [
     id: 'two-seats', target: 'es', language: 'Spanish', title: "Sin flash",
     study: { level: 'A1', title: "The distance between lights", file: 'two-seats-study.webp' },
     pages: [
-      "Inés y yo estamos en el jardín. Ya es de noche. Ella tiene mi cámara.",
-      "Una luz amarilla pasa cerca. «¿La ves?», dice Inés. Apaga la lámpara.",
-      "Me da la cámara. «Quiero una foto aquí, en el pasto. Sin ropa y sin flash».",
-      "Inés se sienta desnuda entre las luces. Mira las luces. «Ahora sí. Toma la foto».",
+      "La cámara.",
+      "¿La ves?",
+      "Sin flash.",
+      "Toma la foto.",
     ],
-    missingWord: "foto", choices: ["silla","foto","llave"],
+    earlierPractice: [
+      { missingWord: "cámara", choices: ["cámara", "cuchara", "cama"] },
+      { missingWord: "ves", choices: ["comes", "vendes", "ves"] },
+      { missingWord: "flash", choices: ["hielo", "flash", "leche"] },
+    ],
+    missingWord: "foto", choices: ["foto", "maleta", "sopa"],
   },
   {
     id: 'under-the-awning', target: 'de', language: 'German', title: "Gelb auf Schwarz",
@@ -134,6 +149,11 @@ export const pictureBooks: PictureBook[] = [
       "Nora liegt nackt auf dem Tuch. Die Farbe leuchtet auf ihrem Arm und ihrem Bein. „Siehst du jetzt die Linie?“",
     ],
     missingWord: "Linie", choices: ["Hand","Linie","Karte"],
+    earlierPractice: [
+      { missingWord: "gelber", choices: ["roter", "gelber", "blauer"] },
+      { missingWord: "Karte", choices: ["Lampe", "Tür", "Karte"] },
+      { missingWord: "Tuch", choices: ["Tuch", "Bild", "Buch"] },
+    ],
   },
   {
     id: 'one-more-track', target: 'ru', language: 'Russian', title: "Пока играет пластинка",
@@ -145,6 +165,11 @@ export const pictureBooks: PictureBook[] = [
       "Вера лежит обнажённая, спиной ко мне. Я беру уголь. «С чего начнёшь?» — спрашивает она. «С твоей руки».",
     ],
     missingWord: "руки", choices: ["руки","тени","спины"],
+    earlierPractice: [
+      { missingWord: "стул", choices: ["шкаф", "стул", "лист"] },
+      { missingWord: "пластинку", choices: ["пластинку", "тарелку", "чашку"] },
+      { missingWord: "одеяло", choices: ["письмо", "пальто", "одеяло"] },
+    ],
   },
   {
     id: 'half-a-stop', target: 'ko', language: 'Korean', title: "두 가지 빛",
@@ -156,6 +181,11 @@ export const pictureBooks: PictureBook[] = [
       "지윤 씨가 옷을 벗고 등을 보인 채 서요. 고개를 살짝 돌리자 옆얼굴이 환해져요. “지금 찍어 주세요.”",
     ],
     missingWord: "지금", choices: ["다시","지금","멀리"],
+    earlierPractice: [
+      { missingWord: "조명", choices: ["의자", "조명", "컵"] },
+      { missingWord: "손에", choices: ["손에", "귀에", "등에"] },
+      { missingWord: "주황색", choices: ["초록색", "노란색", "주황색"] },
+    ],
   },
   {
     id: 'tide-table', target: 'fr', language: 'French', title: "La deuxième silhouette",
@@ -167,7 +197,13 @@ export const pictureBooks: PictureBook[] = [
       "Elle pose nue sur la rive. L’eau est si calme que sa silhouette s’y dessine une seconde fois. Sans se retourner, elle demande : « Tu nous vois toutes les deux ? »",
     ],
     missingWord: "deux", choices: ["deux","nuits","rives"],
+    earlierPractice: [
+      { missingWord: "verte", choices: ["bleue", "verte", "rouge"] },
+      { missingWord: "moitié", choices: ["moitié", "fin", "couleur"] },
+      { missingWord: "sandales", choices: ["lunettes", "bagues", "sandales"] },
+    ],
   },
+  ...gradedBooks,
 ]
 
 export function bookArt(book: PictureBook, panel: string | number) {

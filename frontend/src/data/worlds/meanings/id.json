@@ -60,10 +60,10 @@
     "Kucing itu tertidur di dalam keranjang. Lina dan ibunya tersenyum."
   ],
   "two-seats": [
-    "Aku dan Inés ada di kebun. Hari sudah gelap. Inés memegang kameraku.",
-    "Setitik cahaya kuning melintas di dekat kami. “Kamu lihat?” tanya Inés. Dia mematikan lampu.",
-    "Dia menyerahkan kamera itu kepadaku. “Aku mau difoto di sini, di atas rumput. Tanpa pakaian, tanpa lampu kilat.”",
-    "Inés duduk telanjang di antara titik-titik cahaya itu. Dia memandangi cahaya itu. “Nah, sekarang. Foto aku.”"
+    "Kamera itu.",
+    "Kamu melihatnya?",
+    "Tanpa lampu kilat.",
+    "Ambil fotonya."
   ],
   "under-the-awning": [
     "Di studio, Nora membuka wadah cat kuning. “Coba ulurkan tanganmu sebentar.” Dia melukis satu garis di punggung tanganku.",
@@ -88,5 +88,95 @@
     "Dia memintaku menurunkan kamera sampai langit dan pantulannya masing-masing mengisi separuh bingkai. “Sekarang kamu tahu kenapa aku mau datang sepagi ini?”",
     "Camille melepas sandalnya. “Aku mau berpose telanjang, membelakangimu. Tapi kalau kakiku terpotong di foto, pantulanku juga akan hilang.” Aku mundur selangkah.",
     "Dia berpose telanjang di tepi laguna. Airnya begitu tenang hingga siluetnya tampak sekali lagi di permukaan air. Tanpa menoleh, dia bertanya, “Kami berdua kelihatan?”"
+  ],
+  "red-circle": [
+    "Halo.",
+    "Warnanya merah.",
+    "Di sini.",
+    "Bagus."
+  ],
+  "clay-cup": [
+    "Haein membuat cangkir kecil di meja putar. Rak-rak di belakangnya penuh dengan gerabah.",
+    "Saya menyodorkan secangkir air kepadanya. Haein membasahi jari-jarinya.",
+    "“Tolong potret saya tanpa busana. Saya ingin tangan saya juga terlihat.” Haein memilih tempat untuk meletakkan kamera.",
+    "Haein duduk tanpa busana di depan meja putar. Kedua tangannya mengapit tanah liat yang basah."
+  ],
+  "green-water": [
+    "Saya bersikeras bahwa air itu memang berwarna hijau. Seoyeon menyuruh saya melihat kembali dinding tua yang terpantul di air itu terlebih dahulu.",
+    "Seoyeon menciduk air dengan gelas dan mengangkatnya di depan dinding yang terkena sinar matahari. Air di dalam gelas itu nyaris bening.",
+    "Seoyeon meletakkan gelas lalu menunjuk dinding. “Maukah Anda memotret saya tanpa busana di dalam air? Tepat saat tangan saya menyentuh dinding itu.”",
+    "Sambil berdiri tanpa busana di dalam air, Seoyeon menempelkan satu tangan pada dinding. Seandainya saya tidak melihat foto itu, sampai sekarang saya masih akan mengira bahwa warna hijau itu berasal dari airnya sendiri."
+  ],
+  "paper-lamp": [
+    "Halo.",
+    "Ini lampu.",
+    "Di sini.",
+    "Cahayanya lembut."
+  ],
+  "leaf-bed": [
+    "Di kebun ada daun-daun kuning di bawah kaki kami. Alisa memungut sehelai daun merah.",
+    "Saya mengangkat kamera ke atas kepala. Saya mencoba memotret dari arah tepat di atas.",
+    "Alisa menghamparkan daun-daun itu. “Aku akan berbaring di sini tanpa busana. Tolong potret aku supaya rambut merahku juga terlihat.”",
+    "Di foto, Alisa berbaring miring tanpa busana. Rambut merahnya terurai di atas daun-daun musim gugur."
+  ],
+  "one-count": [
+    "Di pegangan balet, Irina menghitung dengan suara lantang sementara saya menunggu saat yang tepat untuk menekan tombol rana. Pada hitungan “satu”, ia diam tak bergerak.",
+    "Ia kembali menyeimbangkan tubuhnya dengan satu kaki. Saya menekan tombol rana, dan dari senyumnya saya tahu bahwa saya terlambat setengah ketukan.",
+    "“Sekarang potret aku tanpa busana,” usul Irina. “Dengarkan jeda sebelum hitungan dimulai. Kalau kamu menunggu sampai aku bilang ‘satu’, kamu akan terlambat lagi.”",
+    "Dalam foto itu, Irina tanpa busana, tubuhnya condong ke depan dengan satu kaki terangkat ke belakang dan satu tangan memegang pegangan balet. Saya baru mendengarnya berkata “satu” setelah bunyi klik rana."
+  ],
+  "window-chair": [
+    "Halo!",
+    "Sebuah bangku.",
+    "Di sini, ya.",
+    "Cahayanya bagus."
+  ],
+  "last-ball": [
+    "Di ruang biliar yang kosong, Pia menaruh bola putih dekat sekali dengan bantalan tepi meja. “Ayo, kemari ke sisiku,” katanya kepadaku.",
+    "Stik biliar meluncur di antara ibu jari dan telunjuknya. “Kalau kamu menunggu sampai bolanya menggelinding, kamu terlambat.”",
+    "“Untuk foto ini aku akan bermain telanjang,” kata Pia. “Fokuskan kameramu ke tangan kiriku. Tangan itu tetap di meja.”",
+    "Dia membungkuk telanjang di atas kain meja hijau dengan tangan kiri terbuka rata di meja. Aku memotret. Di depan ujung stik, bola putih masih diam."
+  ],
+  "brass-echo": [
+    "Ketika Maren mengangkat pemukul berlapis flanel di ruang latihan yang gelap, tanpa sadar aku mengangkat bahu. Dia melihatnya dan menyeringai.",
+    "Kutunggu pukulan itu, tetapi Maren meletakkan pemukulnya di lantai. Sejalur cahaya bergerak melintasi kuningan, seakan-akan memang ada sesuatu yang mulai bergetar.",
+    "“Masih ingat betapa sunyinya suasana setelah nada terakhir?” tanyanya sambil duduk di depan gong. “Aku ingin punya foto keheningan itu. Aku mau duduk telanjang untuk fotonya.”",
+    "Dia duduk telanjang menyamping di depan cakram keemasan, lengannya melingkar longgar di sekeliling lutut yang ditarik ke dada. Saat menurunkan kamera, aku tersadar bahwa aku sedang menyimak gema nada yang tak pernah dia mainkan."
+  ],
+  "red-mask": [
+    "Halo!",
+    "Buah berwarna merah.",
+    "Di sini, ya.",
+    "Begini?"
+  ],
+  "bike-bell": [
+    "Léa menuntun sepedanya sampai ke tembok bata merah. Aku menunggunya di sana dengan kamera.",
+    "Dia menunjukkan garis putih di tepi jalan. Saat aku mengatur kamera, dia membunyikan bel sepedanya sekali.",
+    "“Jalannya ditutup. Aku mau bersepeda telanjang untuk foto ini. Tunggu aku di dekat garis itu.”",
+    "Bel berbunyi! Léa melintas di depanku, telanjang di atas sepedanya. Dalam foto, batu bata itu membentuk garis-garis merah yang panjang."
+  ],
+  "red-rail": [
+    "Maud menungguku di bordes tangga. “Naiklah satu lantai sambil membawa kameramu. Ada yang ingin kutunjukkan.”",
+    "Aku sedikit mencondongkan badan. Dari sini akhirnya kulihat bagaimana pegangan tangga merah itu melengkung mengitari ruang kosong, seperti garis yang digambar Maud dengan jarinya.",
+    "Dia menginjak salah satu anak tangga. “Di sinilah aku mau berpose telanjang. Kalau tanganku tetap di pegangan tangga, masih kelihatan?”",
+    "Di foto yang diambil dari atas, Maud berdiri telanjang di lengkungan tangga putih. Pandanganku menyusuri pegangan tangga merah itu sampai ke tangannya."
+  ],
+  "clay-spiral": [
+    "Aku fotografer Lucía. Ia berlutut di halaman dan menggambar lingkaran di tanah liat merah.",
+    "Ia memberiku sebatang ranting kecil. Kubuat garis pendek di tepi lingkaran itu. “Begitu sudah bagus,” katanya.",
+    "“Aku ingin difoto telanjang, berlutut di sini,” kata Lucía. Ia meminta kuas untuk membersihkan spiral itu.",
+    "Lucía berlutut telanjang di samping spiral itu. Ia menyapukan kuas di permukaan tanah liat untuk menyingkirkan debu. Aku memotretnya."
+  ],
+  "wind-sheet": [
+    "Saat Elisa mempekerjakanku sebagai fotografer, ia hanya berpesan agar aku memakai sepatu yang nyaman. Sekarang aku paham alasannya. Kami sedang membentangkan seprai putih di tengah hamparan garam.",
+    "Sebelum aku sempat mengangkat kamera, angin sudah mengangkat salah satu sudut seprai. Aku mencoba menangkapnya, berputar setengah lingkaran, lalu kami berdua tertawa.",
+    "Elisa memegang dua sudut seprai. “Potret aku dari belakang dalam keadaan telanjang. Aku ingin seprai ini terlihat seperti cakrawala kedua.”",
+    "Elisa berjalan telanjang sambil merentangkan seprai, dan aku mengikuti geraknya dengan kamera. Dalam foto itu, kain membelah langit dan bayangannya melintang serong di permukaan tanah."
+  ],
+  "uninvited-cat": [
+    "Sudah sepuluh menit aku dan Julia sibuk mencari komposisi yang pas untuk pintu merah di lorong rumahnya. Kalau dua fotografer berkumpul, bahkan sebuah pintu akhirnya punya sisi terbaik untuk dipotret.",
+    "Baru saja kami merasa puas, si kucing duduk santai di ambang pintu. Aku menjentikkan jari agar ia menghampiriku. Ia menatapku dengan kesabaran yang biasanya orang tunjukkan kepada seorang pemula.",
+    "“Potret aku telanjang dari belakang,” kata Julia dari pintu. “Si kucing yang memberi aba-aba.” Kutanya apakah setidaknya aku boleh memandanginya sambil menunggu. “Memang untuk itu aku mengundangmu.”",
+    "Akhirnya si kucing berjalan melintas di depan kamera. Julia, yang berdiri telanjang di dekat pintu, menoleh dan aku mengambil foto itu. “Sebetulnya siapa yang mengarahkan siapa?” tanyanya kemudian."
   ]
 }

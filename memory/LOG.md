@@ -2,6 +2,12 @@
 Newest first. Append-only — entries are never rewritten.
 When this file exceeds ~300 lines, move the oldest half to `archive/log-2026.md`.
 
+## 2026-12-02 — Fifteen graded After Hours books
+
+Added three illustrated stories to each of the five pilot languages and grouped the shelf by language and level. Each group now runs from A1 to B2. All five A1 books pair a short target line with four scenes in twelve base languages. Korean A1 adds romanization. All eighty adult pages have an optional exercise and a way back to the same page. Nora’s revised German setup shows her male photographer. Each new story ends with a distinct original from the NUDECUDE exhibition.
+
+Source and assets are in `frontend/src/data/worlds/`, `frontend/src/pages/PictureBooks.tsx` and `frontend/public/worlds/after-hours/`. The picture-book contract pins all twenty portrait hashes. Six Chrome scenarios with stubbed auth passed 525 checks across the 320, 390 and 1440 pixel layouts. The production build matched all one hundred image files, totaling 4,350,958 bytes. Independent editorial re-review passed after correcting the French fruit, Spanish brush, Korean waterline and same-language practice clue. Physical-device accessibility, native-speaker level calibration and learner trials remain open.
+
 ## 2026-12-02 — The sitter and the finished portrait
 
 The owner asked for the nude sitting to be the ending of all five After Hours stories. `6dcf8ded` rewrote the four pages and twelve meaning editions, replaced the covers and lead-in scenes, and made the credited NUDECUDE work the ordinary fourth illustration. The adult shelf and preceding page identify the destination. Existing book URLs work; the new adult bookmark edition starts previous readers on page one and resumes new readers at their last page. The ten first stories retain their bookmarks. Word Stream remains on hold.

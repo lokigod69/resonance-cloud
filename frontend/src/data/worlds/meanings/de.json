@@ -60,10 +60,10 @@
     "Die Katze schlief im Korb ein. Lina und ihre Mama lächelten."
   ],
   "two-seats": [
-    "Inés und ich sind im Garten. Es ist schon dunkel. Sie hat meine Kamera.",
-    "Ein gelbes Licht schwebt vorbei. „Siehst du es?“, fragt Inés. Sie macht die Lampe aus.",
-    "Sie gibt mir die Kamera. „Ich möchte ein Foto hier im Gras. Ohne Kleidung und ohne Blitz.“",
-    "Inés setzt sich nackt zwischen die Lichter. Sie schaut auf die Lichter. „Jetzt. Mach das Foto.“"
+    "Die Kamera.",
+    "Siehst du es?",
+    "Ohne Blitz.",
+    "Mach das Foto."
   ],
   "under-the-awning": [
     "Nora öffnet im Atelier einen Topf mit gelber Farbe. „Gib mir mal deine Hand.“ Sie malt mir einen Strich auf den Handrücken.",
@@ -88,5 +88,95 @@
     "Sie lässt mich die Kamera tiefer halten, bis der Himmel und sein Spiegelbild je die Hälfte des Bildes einnehmen. „Siehst du, warum ich so früh herkommen wollte?“",
     "Camille streift ihre Sandalen ab. „Ich würde gern nackt posieren, mit dem Rücken zu dir. Aber wenn du mir die Füße abschneidest, verlierst du auch mein Spiegelbild.“ Ich gehe einen Schritt zurück.",
     "Sie posiert nackt am Ufer. Das Wasser ist so still, dass sich ihre Silhouette darin ein zweites Mal abzeichnet. Ohne sich umzudrehen, fragt sie: „Siehst du uns beide?“"
+  ],
+  "red-circle": [
+    "Hallo.",
+    "Es ist rot.",
+    "Genau hier.",
+    "Das ist gut."
+  ],
+  "clay-cup": [
+    "Haein dreht einen kleinen Becher auf der Töpferscheibe. Hinter ihr stehen die Regale voller Keramik.",
+    "Ich reiche ihr einen Becher Wasser. Haein befeuchtet ihre Finger.",
+    "„Fotografieren Sie mich bitte nackt. Meine Hände hätte ich auch gern im Bild.“ Haein sucht einen Platz für die Kamera aus.",
+    "Haein setzt sich nackt an die Töpferscheibe. Sie legt beide Hände um den nassen Ton."
+  ],
+  "green-water": [
+    "Ich beharrte darauf, dass das Wasser von Natur aus grün sei. Seoyeon meinte, ich solle mir erst noch einmal die alte Mauer ansehen, die sich darin spiegelte.",
+    "Seoyeon schöpfte ein Glas Wasser und hielt es vor eine sonnenbeschienene Wand. Im Glas war das Wasser fast durchsichtig.",
+    "Seoyeon stellte das Glas ab und zeigte auf die Mauer. „Würden Sie mich nackt im Wasser fotografieren? Genau dann, wenn meine Hand die Mauer dort berührt.“",
+    "Seoyeon stand nackt im Wasser und legte eine Hand an die Mauer. Hätte ich das Foto nicht gesehen, würde ich das Grün noch immer für die Farbe des Wassers selbst halten."
+  ],
+  "paper-lamp": [
+    "Guten Tag.",
+    "Das ist eine Lampe.",
+    "Genau hier.",
+    "Das Licht ist weich."
+  ],
+  "leaf-bed": [
+    "Im Garten liegen uns gelbe Blätter zu Füßen. Alisa hebt ein einzelnes rotes Blatt auf.",
+    "Ich hebe die Kamera über meinen Kopf. Ich versuche, direkt von oben zu fotografieren.",
+    "Alisa breitet die Blätter aus. „Ich lege mich hier nackt hin. Fotografier mich so, dass auch meine roten Haare zu sehen sind.“",
+    "Auf dem Foto liegt Alisa nackt auf der Seite. Ihre roten Haare breiten sich über das Herbstlaub aus."
+  ],
+  "one-count": [
+    "An der Ballettstange zählt Irina laut, während ich auf den Moment zum Auslösen warte. Bei „eins“ hält sie inne.",
+    "Wieder findet sie auf einem Bein das Gleichgewicht. Ich drücke auf den Auslöser, und an ihrem Lächeln merke ich, dass ich eine halbe Zählzeit zu spät war.",
+    "„Fotografier mich jetzt nackt“, schlägt Irina vor. „Hör auf die Pause vor dem Zählen. Wenn du auf meine Eins wartest, bist du wieder zu spät.“",
+    "Auf dem Foto lehnt sich die nackte Irina vor, ein Bein nach hinten angehoben, eine Hand an der Stange. Ihre Eins hörte ich erst nach dem Klicken des Verschlusses."
+  ],
+  "window-chair": [
+    "Hallo!",
+    "Ein Hocker.",
+    "Hier, bitte.",
+    "Das Licht ist gut."
+  ],
+  "last-ball": [
+    "Im leeren Billardsaal legt Pia die weiße Kugel dicht an die Bande. »Komm mal auf meine Seite«, sagt sie zu mir.",
+    "Das Queue gleitet zwischen Daumen und Zeigefinger. »Wenn du wartest, bis die Kugel rollt, bist du zu spät.«",
+    "»Für das Foto spiele ich nackt«, sagt Pia. »Stell auf meine linke Hand scharf. Die bleibt auf dem Tisch.«",
+    "Nackt beugt sie sich über das grüne Tuch, die linke Hand flach auf dem Tisch. Ich drücke ab. Vor der Spitze liegt die weiße Kugel noch still."
+  ],
+  "brass-echo": [
+    "Als Maren im dunklen Probenraum den Filzschlägel hebt, ziehe ich unwillkürlich die Schultern hoch. Sie bemerkt es und grinst.",
+    "Ich warte auf den Schlag, doch Maren legt den Schlägel auf den Boden. Über das Messing wandert ein Streifen Licht, als wäre doch etwas in Schwingung geraten.",
+    "»Weißt du noch, wie still es nach dem letzten Ton wird?«, fragt sie und setzt sich vor den Gong. »Davon hätte ich gern ein Foto. Ich möchte nackt dafür sitzen.«",
+    "Nackt sitzt sie im Profil vor der goldenen Scheibe, die Arme locker um die angezogenen Knie. Als ich die Kamera senke, ertappe ich mich dabei, wie ich dem Klang eines Tons nachlausche, den sie nie gespielt hat."
+  ],
+  "red-mask": [
+    "Hallo!",
+    "Eine rote Frucht.",
+    "Hier, bitte.",
+    "So?"
+  ],
+  "bike-bell": [
+    "Léa schiebt ihr Rad bis zur roten Backsteinmauer. Ich warte dort mit meiner Kamera auf sie.",
+    "Sie zeigt mir einen weißen Strich am Straßenrand. Während ich meine Kamera einstelle, klingelt sie einmal.",
+    "»Die Straße ist gesperrt. Für das Foto möchte ich nackt fahren. Warte bei dem Strich auf mich.«",
+    "Es klingelt! Léa fährt nackt auf ihrem Rad an mir vorbei. Auf dem Foto bilden die Backsteine lange rote Linien."
+  ],
+  "red-rail": [
+    "Maud wartet auf dem Treppenabsatz auf mich. »Geh mit deiner Kamera ein Stockwerk höher. Ich will dir etwas zeigen.«",
+    "Ich beuge mich ein wenig vor. Von hier aus sehe ich endlich, wie der rote Handlauf in einem Bogen um den freien Raum führt, wie die Linie, die Maud mit dem Finger zeichnet.",
+    "Sie setzt einen Fuß auf eine Stufe. »Hier möchte ich nackt posieren. Wenn ich die Hand auf dem Geländer lasse, kannst du sie dann noch sehen?«",
+    "Auf dem Foto von oben steht Maud nackt in der Biegung der weißen Treppe. Mein Blick folgt dem roten Handlauf bis zu ihrer Hand."
+  ],
+  "clay-spiral": [
+    "Ich bin Lucías Fotograf. Sie kniet sich im Hof hin und zeichnet einen Kreis in den roten Ton.",
+    "Sie gibt mir ein Stöckchen. Ich ziehe einen kurzen Strich am Rand des Kreises. „So ist es gut“, sagt sie.",
+    "„Ich möchte ein Foto von mir, nackt und genau hier auf den Knien“, sagt Lucía. Sie bittet mich um einen Pinsel, um die Spirale zu säubern.",
+    "Lucía kniet nackt neben der Spirale. Mit dem Pinsel streicht sie den Staub vom Ton. Ich mache das Foto."
+  ],
+  "wind-sheet": [
+    "Als Elisa mich als Fotografen engagierte, bat sie mich nur darum, bequeme Schuhe anzuziehen. Jetzt verstehe ich, warum. Mitten in einer Salzwüste falten wir ein weißes Bettlaken auseinander.",
+    "Bevor ich die Kamera heben kann, hebt der Wind eine Ecke des Lakens an. Ich versuche sie zu erwischen, drehe mich dabei halb herum und wir lachen beide.",
+    "Elisa packt das Laken an zwei Ecken. „Fotografier mich nackt von hinten. Das Laken soll wie ein zweiter Horizont aussehen.“",
+    "Elisa geht nackt mit dem ausgebreiteten Laken los und ich folge ihr mit der Kamera. Auf dem Foto schneidet der Stoff durch den Himmel und sein Schatten fällt schräg über den Boden."
+  ],
+  "uninvited-cat": [
+    "Julia und ich suchten schon seit zehn Minuten den richtigen Bildausschnitt für die rote Tür in ihrem Flur. Wenn zwei Fotografen zusammenkommen, hat am Ende sogar eine Tür eine Schokoladenseite.",
+    "Kaum waren wir zufrieden, machte es sich der Kater auf der Schwelle bequem. Ich schnippte mit den Fingern, um ihn zu mir zu locken. Er sah mich mit der Geduld an, die man für einen Anfänger aufbringt.",
+    "„Fotografier mich nackt von hinten“, sagte Julia von der Tür aus. „Der Kater gibt das Zeichen.“ Ich fragte, ob ich sie wenigstens ansehen dürfe, während wir warteten. „Deshalb habe ich dich doch eingeladen.“",
+    "Schließlich spazierte der Kater vor der Kamera durchs Bild. Julia stand nackt an der Tür, drehte den Kopf und ich drückte ab. „Wer hat hier eigentlich bei wem Regie geführt?“, fragte sie mich später."
   ]
 }

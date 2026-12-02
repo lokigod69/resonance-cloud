@@ -1,15 +1,17 @@
 import { useEffect, useRef, useState } from 'react'
 import { BookOpen, ChevronLeft, ChevronRight } from 'lucide-react'
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
-import { bookArt, pictureBooks, type PictureBook } from '@/data/worlds/books'
+import { bookArt, pictureBooks, practiceForPage, type PictureBook, type WordPractice } from '@/data/worlds/books'
 import { useAuth } from '@/hooks/useAuth'
 import { useTranslation } from '@/hooks/useTranslation'
-import type { Locale } from '@/lib/translations'
+import { LANGUAGE_TO_LOCALE, type Locale } from '@/lib/translations'
 import './PictureBooks.css'
 
 const shelf = '/today/worlds'
 const adultShelf = `${shelf}?collection=after-hours`
 const meaningPacks = import.meta.glob<Record<string, string[]>>('../data/worlds/meanings/*.json', { import: 'default' })
+const scenePacks = import.meta.glob<Record<string, string[]>>('../data/worlds/scenes/*.json', { import: 'default' })
+const localeLanguage = Object.fromEntries(Object.entries(LANGUAGE_TO_LOCALE).map(([name, code]) => [code, name]))
 
 function readBookmark(key: string, total: number) {
   try {
@@ -18,14 +20,14 @@ function readBookmark(key: string, total: number) {
   } catch { return 0 }
 }
 
-function PageMeaning({ book, page, locale }: { book: PictureBook; page: number; locale: Locale }) {
+function PageText({ book, page, locale, scene = false }: { book: PictureBook; page: number; locale: Locale; scene?: boolean }) {
   const { t } = useTranslation()
   const [text, setText] = useState<string>()
   const [failed, setFailed] = useState(false)
   const [attempt, setAttempt] = useState(0)
   useEffect(() => {
     let current = true
-    const load = meaningPacks[`../data/worlds/meanings/${locale}.json`]
+    const load = scene ? scenePacks[`../data/worlds/scenes/${locale}.json`] : meaningPacks[`../data/worlds/meanings/${locale}.json`]
     async function read() {
       try {
         const value = (await load())[book.id]?.[page]
@@ -37,31 +39,36 @@ function PageMeaning({ book, page, locale }: { book: PictureBook; page: number; 
     }
     void read()
     return () => { current = false }
-  }, [book.id, page, locale, attempt])
+  }, [book.id, page, locale, scene, attempt])
   if (failed) return <button onClick={() => { setFailed(false); setAttempt(attempt + 1) }}>{t('common.retry')}</button>
-  return <p className="worlds-meaning" lang={locale} role="status">{text ?? t('common.loading')}</p>
+  return <p className={scene ? 'worlds-scene' : 'worlds-meaning'} lang={locale} role="status">{text ?? t('common.loading')}</p>
 }
 
-function MissingWord({ book }: { book: PictureBook }) {
+function MissingWord({ book, page, exercise }: { book: PictureBook; page: number; exercise: WordPractice }) {
   const { t, locale } = useTranslation()
   const [answer, setAnswer] = useState('')
-  const [bankOpen, setBankOpen] = useState(false)
+  const beginner = book.study?.level === 'A1'
+  const [bankOpen, setBankOpen] = useState(beginner)
   const [result, setResult] = useState<'idle' | 'retry' | 'correct' | 'revealed'>('idle')
   const input = useRef<HTMLInputElement>(null)
+  const prompt = useRef<HTMLHeadingElement>(null)
   const composing = useRef(false)
   const done = result === 'correct' || result === 'revealed'
-  const lastLine = book.pages[book.pages.length - 1]
-  const [before, after] = lastLine.split(book.missingWord)
+  const [before, after] = book.pages[page].split(exercise.missingWord)
   const normalize = (value: string) => value.normalize('NFKC').trim().toLocaleLowerCase(book.target)
   function check(value: string) {
-    setResult(normalize(value) === normalize(book.missingWord) ? 'correct' : 'retry')
+    setResult(normalize(value) === normalize(exercise.missingWord) ? 'correct' : 'retry')
   }
-  useEffect(() => { input.current?.focus({ preventScroll: true }) }, [])
+  useEffect(() => {
+    const firstControl = beginner ? prompt.current : input.current
+    firstControl?.focus({ preventScroll: true })
+  }, [beginner])
   return (
     <section className="worlds-practice">
-      <h2>{t('worlds.prompt')}</h2>
+      <h2 ref={prompt} tabIndex={-1}>{t('worlds.prompt')}</h2>
+      {beginner && locale !== book.target && <PageText key={locale} book={book} page={page} locale={locale} />}
       <p className="worlds-passage" id="worlds-cloze" lang={book.target}>
-        {before}<strong>{done ? book.missingWord : <>
+        {before}<strong>{done ? exercise.missingWord : <>
           <span aria-hidden="true">＿＿＿</span>
           <span className="sr-only" lang={locale}>{t('worlds.blank')}</span>
         </>}</strong>{after}
@@ -79,12 +86,12 @@ function MissingWord({ book }: { book: PictureBook }) {
           <button aria-expanded={bankOpen} onClick={() => setBankOpen(!bankOpen)}>{t('worlds.bank')}</button>
           <button onClick={() => setResult('revealed')}>{t('worlds.reveal')}</button>
         </div>
-        {bankOpen && <div className="worlds-actions" lang={book.target}>{book.choices.map(choice =>
+        {bankOpen && <div className="worlds-actions" lang={book.target}>{exercise.choices.map(choice =>
           <button key={choice} onClick={() => { setAnswer(choice); check(choice) }}>{choice}</button>
         )}</div>}
       </>}
       <p role="status">{result === 'retry' && t('worlds.try')}{result === 'correct' && t('today.practice.correct')}
-        {result === 'revealed' && t('worlds.revealed', { word: book.missingWord })}</p>
+        {result === 'revealed' && t('worlds.revealed', { word: exercise.missingWord })}</p>
     </section>
   )
 }
@@ -114,6 +121,7 @@ function Reader({ book, bookmark }: { book: PictureBook; bookmark: string }) {
   const [meaningOpen, setMeaningOpen] = useState(false)
   const heading = useRef<HTMLParagraphElement>(null)
   const last = page === book.pages.length - 1
+  const exercise = practiceForPage(book, page)
   function go(next: number) {
     setPage(next)
     setPractice(false)
@@ -137,27 +145,62 @@ function Reader({ book, bookmark }: { book: PictureBook; bookmark: string }) {
             {t('worlds.page', { page: page + 1, total: book.pages.length })}
             {book.study && last && !practice && <span className="sr-only">. {t(`worlds.art.${book.id}`)}</span>}
           </p>
-          {practice ? <MissingWord book={book} /> : <>
+          {practice && exercise ? <MissingWord book={book} page={page} exercise={exercise} /> : <>
+            {book.study?.level === 'A1' && <PageText key={`scene-${page}-${locale}`} book={book} page={page} locale={locale} scene />}
             <p className="worlds-passage" lang={book.target}>{book.pages[page]}</p>
+            {book.reading && <p className="worlds-reading" lang={`${book.target}-Latn`}>{book.reading[page]}</p>}
             {locale !== book.target && <>
               <button className="worlds-meaning-toggle" aria-expanded={meaningOpen} onClick={() => setMeaningOpen(!meaningOpen)}>
-                {t('worlds.meaning')}
+                {t(meaningOpen ? 'worlds.hideMeaning' : 'worlds.meaning', { language: t(`today.language.${localeLanguage[locale]}`) })}
               </button>
-              {meaningOpen && <PageMeaning key={`${page}-${locale}`} book={book} page={page} locale={locale} />}
+              {meaningOpen && <PageText key={`${page}-${locale}`} book={book} page={page} locale={locale} />}
             </>}
           </>}
           <div className="worlds-actions worlds-turn">
-            {page > 0 && <button aria-label={t('worlds.previous')} onClick={() => go(page - 1)}><ChevronLeft aria-hidden="true" /></button>}
+            {practice && <button onClick={() => go(page)}>{t('worlds.backToPage')}</button>}
+            {!practice && page > 0 && <button aria-label={t('worlds.previous')} onClick={() => go(page - 1)}><ChevronLeft aria-hidden="true" /></button>}
             {!last && <button className="worlds-primary" onClick={() => go(page + 1)}>
               {book.study && page === book.pages.length - 2 ? t('worlds.finalPortrait') : t('worlds.next')} <ChevronRight aria-hidden="true" />
             </button>}
-            {last && !practice && <button className="worlds-primary" onClick={() => { setMeaningOpen(false); setPractice(true) }}>{t('worlds.recall')}</button>}
+            {exercise && !practice && <button className={last ? 'worlds-primary worlds-recall' : 'worlds-recall'} onClick={() => { setMeaningOpen(false); setPractice(true) }}>{t('worlds.recall')}</button>}
             {last && <button onClick={() => go(0)}>{t('worlds.reread')}</button>}
           </div>
         </div>
       </div>
     </article>
   )
+}
+
+function BookList({ books, grouped = false }: { books: PictureBook[]; grouped?: boolean }) {
+  const { t } = useTranslation()
+  return <ul className="worlds-shelf">{books.map(book => <li key={book.id}>
+    <Link to={`${shelf}/${book.id}`}>
+      <img src={bookArt(book, 'cover')} width="192" height="192" alt="" loading="lazy" />
+      <span className="worlds-language">{grouped ? book.study?.level : t(`today.language.${book.language}`)}</span>
+      <strong lang={book.target}>{book.title}</strong>
+    </Link>
+  </li>)}</ul>
+}
+
+const adultLanguages = ['Korean', 'German', 'Spanish', 'Russian', 'French']
+
+function GradedShelf() {
+  const { t } = useTranslation()
+  return <>
+    <p className="worlds-intro">{t('worlds.afterIntro')}</p>
+    <nav className="worlds-jump" aria-label={t('worlds.afterHours')}>
+      {adultLanguages.map(language => <a key={language} href={`#worlds-${LANGUAGE_TO_LOCALE[language]}`}>{t(`today.language.${language}`)}</a>)}
+    </nav>
+    {adultLanguages.map(language => {
+      const books = pictureBooks.filter(book => book.study && book.language === language)
+        .sort((a, b) => a.study!.level.localeCompare(b.study!.level))
+      const id = `worlds-${LANGUAGE_TO_LOCALE[language]}`
+      return <section className="worlds-course" key={language} aria-labelledby={id}>
+        <h2 id={id} tabIndex={-1}>{t(`today.language.${language}`)}</h2>
+        <BookList books={books} grouped />
+      </section>
+    })}
+  </>
 }
 
 export default function PictureBooks() {
@@ -184,14 +227,7 @@ export default function PictureBooks() {
           <Link to={adultShelf} aria-current={adult ? 'page' : undefined}>{t('worlds.afterHours')}</Link>
         </div>
         <h1>{adult ? t('worlds.afterHours') : t('worlds.shelf')}</h1>
-        {adult && <p className="worlds-intro">{t('worlds.afterIntro')}</p>}
-        <ul className="worlds-shelf">{pictureBooks.filter(book => !!book.study === adult).map(book => <li key={book.id}>
-          <Link to={`${shelf}/${book.id}`}>
-            <img src={bookArt(book, 'cover')} width="192" height="192" alt="" loading="lazy" />
-            <span className="worlds-language">{t(`today.language.${book.language}`)}{book.study && ` · ${book.study.level}`}</span>
-            <strong lang={book.target}>{book.title}</strong>
-          </Link>
-        </li>)}</ul>
+        {adult ? <GradedShelf /> : <BookList books={pictureBooks.filter(book => !book.study)} />}
       </>}
     </main>
   )

@@ -3,7 +3,7 @@ Last verified: 2026-09-07 for the hardening additions below; 2026-09-25 for the 
 
 ## Worlds reader
 
-The signed-in Worlds reader loads at `/today/worlds/:bookId?`. Today opens a first story in the selected course when one exists. The shelf at `?collection=after-hours` contains the adult series. `frontend/src/data/worlds/books.ts` owns the target passages, level and study title where applicable, plus a final recall prompt for each book. Page meanings load by base language. Static WebPs live under `frontend/public/worlds/{first-stories,after-hours}/`. The last page of each After Hours book loads its original NUDECUDE portrait as the illustration. Recall follows the ending. The device-local bookmark is scoped to learner, book and edition so old page numbers cannot drop a reader into a rewritten ending.
+The signed-in Worlds reader loads at `/today/worlds/:bookId?`. Today opens a first story in the selected course when one exists. The shelf at `?collection=after-hours` groups adult stories by language and level. `frontend/src/data/worlds/books.ts` combines the original stories with `gradedBooks.ts`. Each adult page owns a word exercise. Separate `meanings/` and `scenes/` packs load by base language. A1 shows a localized scene, a short target line and word choices during practice. The Korean A1 book also carries a reading in Latin letters. Static WebPs live under `frontend/public/worlds/{first-stories,after-hours}/`. Each After Hours book ends on its original NUDECUDE portrait. Device-local bookmarks are scoped to learner, book and edition.
 
 ## September 7 architecture additions
 

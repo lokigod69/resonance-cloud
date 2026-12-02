@@ -60,10 +60,10 @@
     "Le chat s’est endormi dans le panier. Lina et sa maman ont souri."
   ],
   "two-seats": [
-    "Inés et moi sommes dans le jardin. Il fait déjà nuit. C’est elle qui a mon appareil photo.",
-    "Une lumière jaune passe tout près. « Tu la vois ? » demande Inés. Elle éteint la lampe.",
-    "Elle me tend l’appareil. « Je veux une photo ici, dans l’herbe. Sans vêtements et sans flash. »",
-    "Inés s’assoit nue au milieu des lumières. Elle regarde les lumières. « Maintenant, vas-y. Prends la photo. »"
+    "L’appareil photo.",
+    "Tu la vois ?",
+    "Sans flash.",
+    "Prends la photo."
   ],
   "under-the-awning": [
     "Dans l’atelier, Nora ouvre un pot de peinture jaune. « Donne-moi ta main un instant. » Elle peint un trait sur le dos de ma main.",
@@ -88,5 +88,95 @@
     "Elle me fait baisser l’appareil jusqu’à ce que le ciel et son reflet occupent chacun la moitié du cadre. « Tu vois pourquoi je voulais venir si tôt ? »",
     "Camille retire ses sandales. « J’aimerais poser nue, de dos. Mais si tu me coupes les pieds, tu perds aussi mon reflet. » Je recule d’un pas.",
     "Elle pose nue sur la rive. L’eau est si calme que sa silhouette s’y dessine une seconde fois. Sans se retourner, elle demande : « Tu nous vois toutes les deux ? »"
+  ],
+  "red-circle": [
+    "Bonjour.",
+    "C’est rouge.",
+    "Ici même.",
+    "C’est bien."
+  ],
+  "clay-cup": [
+    "Haein façonne un petit gobelet sur le tour de potier. Derrière elle, les étagères sont pleines de poteries.",
+    "Je lui tends un gobelet d’eau. Haein se mouille les doigts.",
+    "« Photographiez-moi nue, s’il vous plaît. J’aimerais qu’on voie aussi mes mains. » Haein choisit un endroit où poser l’appareil.",
+    "Haein s’installe nue devant le tour. Elle entoure l’argile humide de ses deux mains."
+  ],
+  "green-water": [
+    "Je soutenais que l’eau était naturellement verte. Seoyeon m’a dit de commencer par regarder de nouveau le vieux mur qui s’y reflétait.",
+    "Seoyeon a puisé un verre d’eau et l’a tenu devant un mur ensoleillé. Dans le verre, l’eau était presque transparente.",
+    "Seoyeon a posé le verre et a montré le mur du doigt. « Voudriez-vous me photographier nue dans l’eau ? Au moment où ma main touchera ce mur, là-bas. »",
+    "Debout dans l’eau, nue, Seoyeon a posé une main sur le mur. Si je n’avais pas vu cette photo, je croirais encore que ce vert était la couleur de l’eau elle-même."
+  ],
+  "paper-lamp": [
+    "Bonjour.",
+    "C’est une lampe.",
+    "Ici même.",
+    "La lumière est douce."
+  ],
+  "leaf-bed": [
+    "Dans le jardin, il y a des feuilles jaunes sous nos pieds. Alisa ramasse une seule feuille rouge.",
+    "Je lève l’appareil au-dessus de ma tête. J’essaie de prendre une photo à la verticale, d’en haut.",
+    "Alisa étale les feuilles. « Je vais m’allonger ici sans vêtements. Prends-moi en photo de façon qu’on voie aussi mes cheveux roux. »",
+    "Sur la photo, Alisa est allongée nue sur le côté. Ses cheveux roux s’étalent sur les feuilles d’automne."
+  ],
+  "one-count": [
+    "À la barre, Irina compte à voix haute pendant que j’attends le moment de déclencher. À « un », elle s’immobilise.",
+    "Elle retrouve son équilibre sur une jambe. Je déclenche et, à son sourire, je comprends que j’ai un demi-temps de retard.",
+    "« Maintenant, photographie-moi nue, propose Irina. Écoute le silence qui précède le compte. Si tu attends mon “un”, tu seras encore en retard. »",
+    "Sur la photo, Irina est nue, penchée en avant, une jambe levée derrière elle et une main accrochée à la barre. Je n’ai entendu son « un » qu’après le déclic de l’obturateur."
+  ],
+  "window-chair": [
+    "Bonjour !",
+    "Un tabouret.",
+    "Ici, s’il te plaît.",
+    "La lumière est bonne."
+  ],
+  "last-ball": [
+    "Dans la salle de billard vide, Pia pose la bille blanche tout près de la bande. « Viens de mon côté », me dit-elle.",
+    "La queue de billard glisse entre son pouce et son index. « Si tu attends que la bille roule, c’est trop tard. »",
+    "« Pour la photo, je vais jouer nue, dit Pia. Fais la mise au point sur ma main gauche. Elle reste sur la table. »",
+    "Nue, elle se penche sur le tapis vert, la main gauche à plat sur la table. Je déclenche. Devant la pointe de la queue, la bille blanche est encore immobile."
+  ],
+  "brass-echo": [
+    "Quand Maren lève sa mailloche en feutre dans la salle de répétition sombre, je hausse les épaules malgré moi. Elle le remarque et sourit jusqu’aux oreilles.",
+    "J’attends le coup, mais Maren pose sa mailloche par terre. Une bande de lumière parcourt le laiton, comme si quelque chose s’était tout de même mis à vibrer.",
+    "« Tu te souviens du silence qui suit la dernière note ? » demande-t-elle en s’asseyant devant le gong. « J’aimerais une photo de ce silence. Je voudrais poser nue, assise. »",
+    "Elle est assise nue de profil devant le disque doré, les bras passés sans serrer autour des genoux repliés. En baissant mon appareil, je me surprends à guetter l’écho d’une note qu’elle n’a jamais jouée."
+  ],
+  "red-mask": [
+    "Bonjour !",
+    "Un fruit rouge.",
+    "Ici, s’il te plaît.",
+    "Comme ça ?"
+  ],
+  "bike-bell": [
+    "Léa pousse son vélo jusqu’au mur de briques rouges. Je l’attends là avec mon appareil photo.",
+    "Elle me montre un trait blanc au bord de la route. Pendant que je règle mon appareil, elle donne un coup de sonnette.",
+    "« La route est fermée. Je veux rouler nue pour la photo. Attends-moi près du trait. »",
+    "Un coup de sonnette ! Léa passe devant moi, nue sur son vélo. Sur la photo, les briques forment de longues lignes rouges."
+  ],
+  "red-rail": [
+    "Maud m’attend sur le palier. « Monte d’un étage avec ton appareil. Je veux te montrer quelque chose. »",
+    "Je me penche un peu. D’ici, je vois enfin comment la rampe rouge tourne autour du vide, comme le trait que Maud dessine du doigt.",
+    "Elle pose le pied sur une marche. « C’est ici que je veux poser nue. Si je garde la main sur la rampe, tu la vois encore ? »",
+    "Sur la photo prise d’en haut, Maud se tient nue dans la courbe de l’escalier blanc. Je suis la rampe rouge du regard jusqu’à sa main."
+  ],
+  "clay-spiral": [
+    "Je suis le photographe de Lucía. Elle s’agenouille dans la cour et trace un cercle dans l’argile rouge.",
+    "Elle me donne un petit bâton. Je trace un trait court au bord du cercle. « C’est bien comme ça », dit-elle.",
+    "« Je voudrais une photo de moi nue, à genoux, juste ici », dit Lucía. Elle me demande un pinceau pour nettoyer la spirale.",
+    "Lucía est nue, à genoux près de la spirale. Elle passe le pinceau sur l’argile pour en enlever la poussière. Je prends la photo."
+  ],
+  "wind-sheet": [
+    "Quand Elisa m’a engagé comme photographe, elle m’a seulement demandé de mettre des chaussures confortables. Maintenant, je comprends pourquoi. Nous déplions un drap blanc en plein désert de sel.",
+    "Avant que je puisse lever l’appareil, le vent soulève un coin du drap. J’essaie de le rattraper, je fais un demi-tour sur moi-même et nous éclatons de rire tous les deux.",
+    "Elisa saisit le drap par deux coins. « Prends-moi en photo de dos, nue. Je voudrais que le drap ressemble à un autre horizon. »",
+    "Elisa marche nue avec le drap déployé et je la suis avec l’appareil. Sur la photo, le tissu coupe le ciel et son ombre traverse le sol en diagonale."
+  ],
+  "uninvited-cat": [
+    "Cela faisait dix minutes que Julia et moi cherchions le bon cadrage pour la porte rouge de son couloir. Mettez deux photographes ensemble et même une porte finit par avoir un bon profil.",
+    "Au moment précis où le cadrage nous convenait, le chat s’est installé sur le seuil. J’ai claqué des doigts pour le faire venir. Il m’a regardé avec la patience qu’on réserve aux débutants.",
+    "« Prends-moi en photo nue, de dos, a dit Julia depuis la porte. C’est le chat qui donne le signal. » Je lui ai demandé si je pouvais au moins la regarder en attendant. « C’est pour ça que je t’ai invité. »",
+    "Le chat a fini par traverser le champ devant l’appareil. Julia, nue près de la porte, a tourné la tête et j’ai pris la photo. « Qui a dirigé qui ? » m’a-t-elle demandé plus tard."
   ]
 }

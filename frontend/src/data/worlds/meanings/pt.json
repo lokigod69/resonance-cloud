@@ -60,10 +60,10 @@
     "O gato adormeceu no cesto. Lina e a mãe dela sorriram."
   ],
   "two-seats": [
-    "Inés e eu estamos no jardim. Já escureceu. Ela está com a minha câmera.",
-    "Uma luz amarela passa bem perto. “Está vendo?”, pergunta Inés. Ela apaga a luminária.",
-    "Ela me entrega a câmera. “Quero uma foto bem aqui na grama. Sem roupa e sem flash.”",
-    "Inés se senta nua entre as luzes. Olha para as luzes. “Agora sim. Tira a foto.”"
+    "A câmera.",
+    "Está vendo?",
+    "Sem flash.",
+    "Tire a foto."
   ],
   "under-the-awning": [
     "No ateliê, Nora abre um pote de tinta amarela. “Me dá a mão um instante.” Ela pinta um traço nas costas da minha mão.",
@@ -88,5 +88,95 @@
     "Ela me faz baixar a câmera até que o céu e seu reflexo ocupem, cada um, metade do enquadramento. “Viu por que eu queria vir tão cedo?”",
     "Camille tira as sandálias. “Queria posar nua, de costas. Mas, se você cortar meus pés, vai perder meu reflexo também.” Dou um passo para trás.",
     "Ela posa nua na margem. A água está tão parada que sua silhueta se desenha nela uma segunda vez. Sem se virar, ela pergunta: “Dá para ver nós duas?”"
+  ],
+  "red-circle": [
+    "Olá.",
+    "É vermelho.",
+    "Aqui mesmo.",
+    "Está bom."
+  ],
+  "clay-cup": [
+    "Haein faz um copinho no torno de oleiro. Atrás dela, as prateleiras estão cheias de peças de cerâmica.",
+    "Passo a ela um copo de água. Haein molha os dedos.",
+    "“Por favor, me fotografe nua. Gostaria que minhas mãos também aparecessem.” Haein escolhe o lugar para a câmera.",
+    "Haein se senta nua diante do torno. Ela envolve a argila molhada com as duas mãos."
+  ],
+  "green-water": [
+    "Eu insistia que a água era verde por natureza. Seoyeon disse que, antes de tudo, eu devia olhar de novo para o velho muro refletido nela.",
+    "Seoyeon encheu um copo com aquela água e o segurou diante de uma parede iluminada pelo sol. No copo, a água era quase transparente.",
+    "Seoyeon pousou o copo e apontou para o muro. “Você poderia me fotografar nua na água? Bem na hora em que minha mão tocar aquele muro.”",
+    "Nua, de pé na água, Seoyeon apoiou uma das mãos no muro. Se eu não tivesse visto aquela foto, ainda acharia que aquele verde era a cor da própria água."
+  ],
+  "paper-lamp": [
+    "Olá.",
+    "Isto é uma luminária.",
+    "Aqui mesmo.",
+    "A luz é suave."
+  ],
+  "leaf-bed": [
+    "No jardim há folhas amarelas sob os nossos pés. Alisa apanha uma única folha vermelha.",
+    "Levanto a câmera acima da cabeça. Tento fotografar de cima, na vertical.",
+    "Alisa espalha as folhas. “Vou me deitar aqui sem roupa. Tire uma foto em que meu cabelo ruivo também apareça.”",
+    "Na foto, Alisa está deitada de lado, sem roupa. Seu cabelo ruivo se espalha sobre as folhas de outono."
+  ],
+  "one-count": [
+    "Na barra, Irina conta em voz alta enquanto espero o momento de apertar o disparador. No “um”, ela fica imóvel.",
+    "Ela volta a se equilibrar em uma perna. Aperto o disparador e, pelo sorriso dela, percebo que me atrasei meio tempo.",
+    "“Agora me fotografe nua”, propõe Irina. “Escute a pausa antes da contagem. Se esperar pelo meu ‘um’, vai se atrasar de novo.”",
+    "Na foto, Irina está nua, inclinada para a frente, com uma perna levantada para trás e uma das mãos segurando a barra. Só ouvi o “um” dela depois do clique do obturador."
+  ],
+  "window-chair": [
+    "Olá!",
+    "Um banco.",
+    "Aqui, por favor.",
+    "A luz está boa."
+  ],
+  "last-ball": [
+    "No salão de bilhar vazio, Pia coloca a bola branca bem perto da borda da mesa. “Venha para o meu lado”, ela me diz.",
+    "O taco desliza entre o polegar e o indicador. “Se esperar até a bola rolar, já é tarde.”",
+    "“Para a foto, vou jogar nua”, diz Pia. “Foque na minha mão esquerda. Ela fica na mesa.”",
+    "Nua, ela se inclina sobre o feltro verde, com a mão esquerda espalmada na mesa. Faço a foto. Diante da ponta do taco, a bola branca continua parada."
+  ],
+  "brass-echo": [
+    "Quando Maren ergue a baqueta de feltro na sala de ensaio escura, encolho os ombros sem querer. Ela percebe e abre um sorriso.",
+    "Espero a batida, mas Maren põe a baqueta no chão. Uma faixa de luz percorre o latão, como se, afinal, alguma coisa tivesse começado a vibrar.",
+    "“Você se lembra do silêncio depois da última nota?”, pergunta, sentando-se na frente do gongo. “Eu queria uma foto desse silêncio. Quero posar sentada, nua.”",
+    "Ela está sentada nua, de perfil diante do disco dourado, com os braços soltos em volta dos joelhos recolhidos. Quando abaixo a câmera, me pego escutando o eco de uma nota que ela nunca tocou."
+  ],
+  "red-mask": [
+    "Olá!",
+    "Uma fruta vermelha.",
+    "Aqui, por favor.",
+    "Assim?"
+  ],
+  "bike-bell": [
+    "Léa empurra a bicicleta até o muro de tijolos vermelhos. Espero por ela ali com a câmera.",
+    "Ela me mostra um traço branco na beira da estrada. Enquanto ajusto a câmera, ela toca a campainha da bicicleta.",
+    "“A estrada está fechada. Quero pedalar nua para a foto. Espere por mim perto do traço.”",
+    "A campainha toca! Léa passa por mim, nua na bicicleta. Na foto, os tijolos formam longas linhas vermelhas."
+  ],
+  "red-rail": [
+    "Maud me espera no patamar. “Suba um andar com a câmera. Quero lhe mostrar uma coisa.”",
+    "Eu me inclino um pouco. Daqui, finalmente vejo como o corrimão vermelho faz a curva ao redor do vão, como o traço que Maud desenha com o dedo.",
+    "Ela põe o pé num degrau. “É aqui que eu quero posar nua. Se eu deixar a mão no corrimão, você ainda consegue vê-la?”",
+    "Na foto tirada de cima, Maud está de pé, nua, na curva da escada branca. Sigo com o olhar o corrimão vermelho até a mão dela."
+  ],
+  "clay-spiral": [
+    "Sou o fotógrafo de Lucía. Ela se ajoelha no pátio e desenha um círculo na argila vermelha.",
+    "Ela me dá um graveto. Faço um traço curto na borda do círculo. “Assim está bom”, diz ela.",
+    "“Quero uma foto minha nua, de joelhos bem aqui”, diz Lucía. Ela me pede um pincel para limpar a espiral.",
+    "Lucía está nua, de joelhos ao lado da espiral. Ela passa o pincel na argila para tirar a poeira. Tiro a foto."
+  ],
+  "wind-sheet": [
+    "Quando Elisa me contratou como fotógrafo, só me pediu que usasse sapatos confortáveis. Agora entendo por quê. Estamos abrindo um lençol branco no meio de um deserto de sal.",
+    "Antes que eu consiga levantar a câmera, o vento levanta uma ponta do lençol. Tento agarrá-la, dou meia-volta e nós dois caímos na risada.",
+    "Elisa segura o lençol por duas pontas. “Tire uma foto minha de costas, nua. Quero que o lençol pareça outro horizonte.”",
+    "Elisa caminha nua com o lençol aberto, e eu a acompanho com a câmera. Na foto, o tecido corta o céu e sua sombra atravessa o chão na diagonal."
+  ],
+  "uninvited-cat": [
+    "Eu e Julia já estávamos havia dez minutos enquadrando a porta vermelha do corredor da casa dela. Quando dois fotógrafos se juntam, até uma porta acaba tendo um ângulo favorito.",
+    "Bem quando ficamos satisfeitos, o gato se instalou na soleira. Estalei os dedos para ele vir até mim. Ele me olhou com a paciência que se tem com um principiante.",
+    "“Tire uma foto minha nua, de costas”, disse Julia lá da porta. “O gato dá o sinal.” Perguntei se pelo menos podia olhar para ela enquanto esperávamos. “Foi para isso que eu te convidei.”",
+    "O gato acabou passando em frente à câmera. Julia, nua junto à porta, virou a cabeça e eu tirei a foto. “Quem dirigiu quem?”, ela me perguntou depois."
   ]
 }

@@ -60,10 +60,10 @@
     "El gato se durmió en la cesta. Lina y su mamá sonrieron."
   ],
   "two-seats": [
-    "Inés y yo estamos en el jardín. Ya es de noche. Ella tiene mi cámara.",
-    "Una luz amarilla pasa cerca. «¿La ves?», dice Inés. Apaga la lámpara.",
-    "Me da la cámara. «Quiero una foto aquí, en el pasto. Sin ropa y sin flash».",
-    "Inés se sienta desnuda entre las luces. Mira las luces. «Ahora sí. Toma la foto»."
+    "La cámara.",
+    "¿La ves?",
+    "Sin flash.",
+    "Toma la foto."
   ],
   "under-the-awning": [
     "En el estudio, Nora abre un bote de pintura amarilla. «Dame la mano un momento». Me pinta una raya en el dorso de la mano.",
@@ -88,5 +88,95 @@
     "Me hace bajar la cámara hasta que el cielo y su reflejo ocupan cada uno la mitad del encuadre. «¿Ves por qué quería venir tan temprano?»",
     "Camille se quita las sandalias. «Me gustaría posar desnuda, de espaldas. Pero si me cortas los pies, pierdes también mi reflejo». Doy un paso atrás.",
     "Posa desnuda en la orilla. El agua está tan quieta que su silueta se dibuja en ella por segunda vez. Sin darse la vuelta, pregunta: «¿Nos ves a las dos?»"
+  ],
+  "red-circle": [
+    "Hola.",
+    "Es rojo.",
+    "Aquí mismo.",
+    "Está bien."
+  ],
+  "clay-cup": [
+    "Haein hace un vasito en el torno. Los estantes detrás de ella están llenos de cerámica.",
+    "Le paso un vaso de agua. Haein se moja los dedos.",
+    "«Fotografíeme desnuda, por favor. Me gustaría que también se vieran mis manos». Haein elige el sitio para la cámara.",
+    "Haein se sienta desnuda ante el torno. Rodea el barro húmedo con las dos manos."
+  ],
+  "green-water": [
+    "Yo insistía en que el agua era verde por naturaleza. Seoyeon me dijo que empezara por mirar otra vez el viejo muro reflejado en ella.",
+    "Seoyeon llenó un vaso con aquella agua y lo sostuvo delante de una pared iluminada por el sol. En el vaso, el agua era casi transparente.",
+    "Seoyeon dejó el vaso y señaló el muro. «¿Me fotografiaría desnuda en el agua? Justo cuando mi mano toque ese muro».",
+    "De pie en el agua, desnuda, Seoyeon apoyó una mano en el muro. Si no hubiera visto aquella foto, aún creería que ese verde era el color del agua misma."
+  ],
+  "paper-lamp": [
+    "Hola.",
+    "Es una lámpara.",
+    "Aquí mismo.",
+    "La luz es suave."
+  ],
+  "leaf-bed": [
+    "En el jardín hay hojas amarillas bajo nuestros pies. Alisa recoge una sola hoja roja.",
+    "Levanto la cámara por encima de la cabeza. Pruebo a hacer una foto desde arriba, en vertical.",
+    "Alisa extiende las hojas. «Me voy a tumbar aquí sin ropa. Hazme una foto en la que también se vea mi cabello rojizo».",
+    "En la foto Alisa está tumbada de lado, sin ropa. Su cabello rojizo se extiende sobre las hojas de otoño."
+  ],
+  "one-count": [
+    "En la barra, Irina cuenta en voz alta mientras yo espero el momento de disparar. Al decir «uno», se queda inmóvil.",
+    "Vuelve a encontrar el equilibrio sobre una pierna. Aprieto el disparador y, por su sonrisa, comprendo que he llegado medio tiempo tarde.",
+    "«Ahora hazme una foto desnuda», propone Irina. «Escucha la pausa antes de la cuenta. Si esperas a oír mi “uno”, volverás a llegar tarde».",
+    "En la foto, Irina está desnuda, inclinada hacia delante, con una pierna levantada hacia atrás y una mano agarrada a la barra. Solo oí su «uno» después del clic del obturador."
+  ],
+  "window-chair": [
+    "¡Hola!",
+    "Un taburete.",
+    "Aquí, por favor.",
+    "La luz es buena."
+  ],
+  "last-ball": [
+    "En la sala de billar vacía, Pia coloca la bola blanca muy cerca de la banda. «Ven a mi lado», me dice.",
+    "El taco se desliza entre el pulgar y el índice. «Si esperas a que la bola ruede, ya es tarde».",
+    "«Para la foto voy a jugar desnuda —dice Pia—. Enfoca mi mano izquierda. Se queda en la mesa».",
+    "Desnuda, se inclina sobre el paño verde, con la mano izquierda apoyada de plano en la mesa. Disparo. Delante de la punta del taco, la bola blanca sigue quieta."
+  ],
+  "brass-echo": [
+    "Cuando Maren levanta la maza de fieltro en la oscura sala de ensayo, encojo los hombros sin querer. Ella se da cuenta y sonríe de oreja a oreja.",
+    "Espero el golpe, pero Maren deja la maza en el suelo. Una franja de luz recorre el latón, como si, después de todo, algo hubiera empezado a vibrar.",
+    "«¿Recuerdas el silencio que queda tras la última nota?», me pregunta mientras se sienta frente al gong. «Quisiera una foto de ese silencio. Quiero posar sentada y desnuda».",
+    "Está sentada desnuda de perfil ante el disco dorado, con los brazos flojos en torno a las rodillas recogidas. Al bajar la cámara, me sorprendo escuchando cómo se apaga una nota que ella nunca tocó."
+  ],
+  "red-mask": [
+    "¡Hola!",
+    "Una fruta roja.",
+    "Aquí, por favor.",
+    "¿Así?"
+  ],
+  "bike-bell": [
+    "Léa empuja su bici hasta el muro de ladrillos rojos. La espero allí con mi cámara.",
+    "Me enseña una raya blanca al borde de la carretera. Mientras ajusto la cámara, toca el timbre.",
+    "«La carretera está cerrada. Quiero ir desnuda en bici para la foto. Espérame junto a la raya».",
+    "¡Suena el timbre! Léa pasa por delante de mí, desnuda en su bici. En la foto, los ladrillos forman largas líneas rojas."
+  ],
+  "red-rail": [
+    "Maud me espera en el rellano. «Sube un piso con la cámara. Quiero enseñarte una cosa».",
+    "Me asomo un poco. Desde aquí por fin veo cómo el pasamanos rojo sigue la curva del hueco, igual que la línea que Maud dibuja con el dedo.",
+    "Pone un pie en un escalón. «Aquí quiero posar desnuda. Si dejo la mano en el pasamanos, ¿todavía la ves?».",
+    "En la foto tomada desde arriba, Maud está de pie, desnuda, en la curva de la escalera blanca. Sigo con la mirada el pasamanos rojo hasta su mano."
+  ],
+  "clay-spiral": [
+    "Soy el fotógrafo de Lucía. Ella se arrodilla en el patio y dibuja un círculo en la arcilla roja.",
+    "Me da un palito. Hago una raya corta en el borde del círculo. «Así está bien», dice.",
+    "«Quiero una foto desnuda, aquí de rodillas», dice Lucía. Me pide una brocha para limpiar la espiral.",
+    "Lucía está desnuda, de rodillas junto a la espiral. Pasa la brocha por la arcilla para quitar el polvo. Tomo la foto."
+  ],
+  "wind-sheet": [
+    "Cuando Elisa me contrató como fotógrafo, solo me pidió que llevara zapatos cómodos. Ahora entiendo por qué. Estamos desplegando una sábana blanca en medio de un salar.",
+    "Antes de que pueda levantar la cámara, el viento levanta una esquina de la sábana. Intento atraparla, doy media vuelta y los dos nos reímos.",
+    "Elisa agarra la sábana por dos puntas. «Sácame una foto de espaldas, desnuda. Quiero que la sábana parezca otro horizonte».",
+    "Elisa camina desnuda con la sábana abierta y yo la sigo con la cámara. En la foto, la tela corta el cielo y su sombra cruza el suelo en diagonal."
+  ],
+  "uninvited-cat": [
+    "Julia y yo llevábamos diez minutos encuadrando la puerta roja de su pasillo. Cuando se juntan dos fotógrafos, hasta una puerta termina teniendo un lado bueno.",
+    "Justo cuando quedamos conformes, el gato se instaló en el umbral. Chasqueé los dedos para que viniera. Me miró con la paciencia que se le tiene a un principiante.",
+    "«Sacame una foto desnuda, de espaldas», dijo Julia desde la puerta. «El gato da la señal». Le pregunté si al menos podía mirarla mientras esperábamos. «Para eso te invité».",
+    "El gato terminó cruzando por delante de la cámara. Julia, desnuda junto a la puerta, volvió la cabeza y yo hice la foto. «¿Quién dirigió a quién?», me preguntó después."
   ]
 }

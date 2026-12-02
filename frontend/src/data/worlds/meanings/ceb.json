@@ -60,10 +60,10 @@
     "Nangatulog ang iring sa bukag. Nagpahiyom si Lina ug ang iyang mama."
   ],
   "two-seats": [
-    "Naa mi ni Inés sa tanaman. Gabii na. Naa niya ang akong kamera.",
-    "Usa ka dalag nga kahayag ang milabay duol namo. “Kita ka ato?” nangutana si Inés. Gipalong niya ang lampara.",
-    "Gitunol niya nako ang kamera. “Gusto kong magpalitrato dinhi mismo sa sagbot. Walay sapot, walay flash.”",
-    "Milingkod si Inés nga hubo taliwala sa mga kahayag. Mitan-aw siya sa mga kahayag. “Karon na. Kuhaa na ang litrato.”"
+    "Ang kamera.",
+    "Makita nimo?",
+    "Walay flash.",
+    "Kuhaa ang litrato."
   ],
   "under-the-awning": [
     "Sa estudyo, giablihan ni Nora ang sudlanan sa dalag nga pintura. “Ihatag sa ako ang imong kamot kadiyot.” Gipintalan niyag linya ang likod sa akong kamot.",
@@ -88,5 +88,95 @@
     "Sa iyang hangyo, gipaubos nako ang kamera hangtod nga katunga sa hulagway ang langit ug ang laing katunga ang repleksiyon niini sa tubig. “Kita ka nganong gusto kong moanhi og sayo kaayo?”",
     "Gihubo ni Camille ang iyang sandalyas. “Mopose unta ko nga hubo, magtalikod nimo. Pero kon maputol sa litrato ang akong mga tiil, mawala sab ang akong repleksiyon.” Miatras kog usa ka lakang.",
     "Mipose siya nga hubo sa daplin sa tubig. Sa kalinaw sa tubig, makita pag-usab sa ibabaw niini ang iyang silweta. Wala siya molingi dihang nangutana siya, “Makita nimo ming duha?”"
+  ],
+  "red-circle": [
+    "Kumusta.",
+    "Pula kini.",
+    "Dinhi mismo.",
+    "Maayo."
+  ],
+  "clay-cup": [
+    "Naghimo si Haein og gamayng tasa sa ligid sa magkukulon. Puno sa mga hinimong kulon ang mga estante sa iyang luyo.",
+    "Gitunolan nako siya og usa ka tasang tubig. Gibasa ni Haein ang iyang mga tudlo.",
+    "“Palihog kuhai kog hulagway nga hubo. Gusto ko nga makita sab ang akong mga kamot.” Gipili ni Haein ang dapit nga butangan sa kamera.",
+    "Milingkod si Haein nga hubo atubangan sa ligid sa magkukulon. Gikupkop niya sa duha ka kamot ang basang yutang kulonon."
+  ],
+  "green-water": [
+    "Miinsistir ko nga berde gyod ang tubig mismo. Matod ni Seoyeon, ang una nakong angayng buhaton mao ang pagtan-aw pag-usab sa repleksyon sa karaang bungbong diha sa tubig.",
+    "Misalok si Seoyeon og usa ka basong tubig ug giisa kini atubangan sa bungbong nga nasidlakan sa adlaw. Ang tubig sa baso halos tin-aw.",
+    "Gibutang ni Seoyeon ang baso ug gitudlo ang bungbong. “Mahimo ba ko nimong kuhaan og hulagway nga hubo diha sa tubig? Sa higayon nga modapat ang akong kamot nianang bungbonga.”",
+    "Hubo si Seoyeon ug nagtindog sa tubig samtang gipatong niya ang usa ka kamot sa bungbong. Kon wala nako makita kadtong hulagway, magtuo gihapon unta ko nga ang berde mao ang kolor sa tubig mismo."
+  ],
+  "paper-lamp": [
+    "Kumusta.",
+    "Lampara kini.",
+    "Dinhi mismo.",
+    "Malumo ang kahayag."
+  ],
+  "leaf-bed": [
+    "Sa tanaman, dalag nga mga dahon ang naa sa among tiilan. Mipunit si Alisa og usa ka pulang dahon.",
+    "Gialsa nako ang kamera ibabaw sa akong ulo. Gisulayan nakog kuha ang hulagway gikan sa tukmang ibabaw.",
+    "Gikatag ni Alisa ang mga dahon. “Mohigda ko dinhi nga walay sinina. Kuhai kog hulagway nga makita sab ang akong pulang buhok.”",
+    "Sa hulagway, naghigda si Alisa nga walay sinina ug nagtakilid. Nagkatag ang iyang pulang buhok sa ibabaw sa mga dahon sa tingdagdag."
+  ],
+  "one-count": [
+    "Sa barandilya sa ballet, nag-ihap si Irina sa makusog nga tingog samtang naghulat ko sa higayon nga mopislit sa buton sa kamera. Sa “usa,” mohunong siya sa paglihok.",
+    "Mibalanse na sab siya sa usa ka tiil. Gipislit nako ang buton, ug sa iyang pahiyom nasabtan nako nga naulahi kog tunga sa kumpas.",
+    "“Karon, kuhai kog hulagway nga hubo,” sugyot ni Irina. “Paminawa ang kahilom sa dili pa ko moihap. Kon maghulat ka sa akong ‘usa,’ maulahi ka na sab.”",
+    "Sa hulagway, hubo si Irina ug nakaduko paabante, giisa ang usa ka bitiis paatras ug nagkupot sa barandilya sa usa ka kamot. Human na sa pitik sa kamera nako nadungog ang iyang “usa.”"
+  ],
+  "window-chair": [
+    "Kumusta!",
+    "Usa ka bangkito.",
+    "Dinhi, palihog.",
+    "Nindot ang kahayag."
+  ],
+  "last-ball": [
+    "Sa walay tawong bilyaran, gibutang ni Pia ang puting bola duol kaayo sa bandaha. “Diri sa akong kilid,” miingon siya nako.",
+    "Midailos ang tako tali sa iyang kumagko ug tudlo nga tigtudlo. “Kon hulaton pa nimo nga moligid ang bola, ulahi na ka.”",
+    "“Magduwa ko nga hubo para sa litrato,” miingon si Pia. “Ipokus ang kamera sa akong wala nga kamot. Magpabilin kana sa lamesa.”",
+    "Miduko siya nga hubo ibabaw sa berdeng panapton, ang wala nga kamot nakapatag sa lamesa. Gipislit nako ang shutter. Sa atubangan sa tumoy sa tako, wala pa molihok ang puting bola."
+  ],
+  "brass-echo": [
+    "Sa dihang giisa ni Maren ang pamukpok nga binalot og felt sa ngitngit nga lawak-ensayohan, wala tuyoa nga miisa ang akong mga abaga. Namatikdan niya kini ug mipahiyom siya og lapad.",
+    "Naghulat ko sa hampak, apan gibutang ni Maren ang pamukpok sa salog. Usa ka gilis sa kahayag ang milatas sa tumbaga, nga morag may misugod gayod og kurog.",
+    "“Nahinumdom ka unsa kahilom human sa kataposang nota?” nangutana siya samtang milingkod atubangan sa gong. “Gusto kog litrato nianang kahiloma. Gusto kong maglingkod nga hubo para ana.”",
+    "Naglingkod siyang hubo nga nagtakilid atubangan sa bulawang-kolor nga lingin, ang mga bukton luag nga naggakos sa iyang gipilo nga mga tuhod. Sa pagpaubos nako sa kamera, namatikdan nakong naminaw diay ko sa nagkahanaw nga tingog sa nota nga wala gayod niya tukara."
+  ],
+  "red-mask": [
+    "Kumusta!",
+    "Usa ka pulang prutas.",
+    "Dinhi, palihog.",
+    "Ingani?"
+  ],
+  "bike-bell": [
+    "Gitukmod ni Léa ang iyang bisikleta paingon sa bungbong nga hinimo sa pulang tisa. Nagpaabot ko niya didto, dala ang akong kamera.",
+    "Gipakita niya nako ang puting linya sa daplin sa dalan. Samtang akong giandam ang kamera, gipatingog niya ang kampanilya sa bisikleta.",
+    "“Sirado ang dalan. Gusto kong magbisikleta nga hubo para sa litrato. Hulata ko duol sa linya.”",
+    "Mitingog ang kampanilya! Milabay si Léa sa akong atubangan, hubo nga nagsakay sa iyang bisikleta. Sa litrato, ang mga tisa nahimong tag-as nga pulang mga linya."
+  ],
+  "red-rail": [
+    "Naghulat si Maud nako sa patag tali sa duha ka hugna sa hagdanan. “Saka og usa ka andana dala ang imong kamera. Naa koy gustong ipakita nimo.”",
+    "Miyukbo ko og gamay aron motan-aw sa ubos. Gikan dinhi nakita ra gyod nako ang kurba sa pulang barandilya libot sa haw-ang, sama sa linyang gidrowing ni Maud sa iyang tudlo.",
+    "Gipatong niya ang iyang tiil sa usa ka ang-ang. “Dinhi ko gustong mopose nga hubo. Kon ibilin nako ang akong kamot sa barandilya, makita pa nimo kini?”",
+    "Sa litrato nga gikuha gikan sa ibabaw, nagbarog si Maud nga hubo diha sa kurba sa puting hagdanan. Gisundan nako sa akong tan-aw ang pulang barandilya hangtod sa iyang kamot."
+  ],
+  "clay-spiral": [
+    "Ako ang potograpo ni Lucía. Miluhod siya sa nataran ug nagdrowing og lingin sa pulang yutang kulonon.",
+    "Gitagaan ko niya og gamayng sungkod. Naghimo kog mubo nga linya sa daplin sa lingin. “Maayo na kana,” matod niya.",
+    "“Gusto kong magpalitrato nga hubo, magluhod dinhi mismo,” matod ni Lucía. Nangayo siya kanako og brotsa aron hinloan ang espiral.",
+    "Nagluhod nga hubo si Lucía sa tapad sa espiral. Gisilhigan niya sa brotsa ang yutang kulonon aron matangtang ang abog. Gikuha nako ang litrato."
+  ],
+  "wind-sheet": [
+    "Pagkuha ni Elisa kanako isip iyang potograpo, usa ra ang iyang gihangyo, nga magsul-ob kog komportableng sapatos. Karon nasabtan na nako kon ngano. Nagbuklad mig puting hapin sa higdaanan sa tunga sa patag nga natabonan og asin.",
+    "Sa wala pa nako maalsa ang kamera, gialsa na sa hangin ang usa ka suok sa hapin. Misulay kog dakop niini, nakatuyok kog katunga ug mikatawa ming duha.",
+    "Gigunitan ni Elisa ang duha ka suok sa hapin. “Litratohi ko gikan sa luyo samtang hubo ko. Gusto ko nga ang hapin morag laing kapunawpunawan.”",
+    "Naglakaw nga hubo si Elisa samtang gibuklad niya ang hapin, ug gisundan nako siya gamit ang kamera. Sa litrato, ang panapton milatas sa langit ug ang landong niini mitabok nga pahilis sa yuta."
+  ],
+  "uninvited-cat": [
+    "Napulo na ka minuto nga nangita mi ni Julia sa hustong anggulo para sa pulang pultahan sa iyang pasilyo. Kon magtapok ang duha ka potograpo, bisan ang pultahan aduna na hinuoy kilid nga mas nindot sa litrato.",
+    "Sa dihang nakontento na mi, mipahimutang ang iring sa ganghaan. Nagpitik kog tudlo aron moduol siya. Gitan-aw ko niya sa matang sa pasensya nga kasagarang igahin alang sa usa ka bag-ohan.",
+    "“Litratohi ko nga hubo gikan sa luyo,” matod ni Julia gikan sa may pultahan. “Ang iring ang mohatag sa sinyas.” Nangutana ko kon puwede ba ko bisan motan-aw lang kaniya samtang naghulat mi. “Mao bitaw nay rason nga giimbitar tika.”",
+    "Sa kataposan milatas ang iring sa atubangan sa kamera. Si Julia, nga nagtindog nga hubo tapad sa pultahan, milingi ug gikuha nako ang litrato. “Kinsa may nagdirehe kang kinsa?” nangutana siya nako sa ulahi."
   ]
 }
